@@ -1,0 +1,17 @@
+{
+  "steps": {
+    "max_absolute_delta": 2.294921875,
+    "mean_scale_relative_delta": 3.7480935134226456e-05,
+    "finite": true
+  },
+  "max": {
+    "max_absolute_delta": 2.923828125,
+    "mean_scale_relative_delta": 7.224124419735745e-05,
+    "finite": true
+  },
+  "sum": {
+    "max_absolute_delta": 23.78125,
+    "mean_scale_relative_delta": 3.840429781121202e-05,
+    "finite": true
+  }
+}

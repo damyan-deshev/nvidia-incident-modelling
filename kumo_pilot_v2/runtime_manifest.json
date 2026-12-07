@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-12-05T23:12:07.735253+00:00",
+  "python": "3.12.11 (main, Aug 18 2025, 19:02:39) [Clang 20.1.4 ]",
+  "platform": "macOS-27.2-arm64-arm-64bit",
+  "packages": {
+    "kumo-engine": "1.1.0",
+    "torch": "2.15.0",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "chronos-forecasting": "3.0.0",
+    "torch-geometric": "2.8.1",
+    "scikit-learn": "1.9.1"
+  },
+  "source_runtime_manifest": "../kumo_experiment/runtime_manifest.json",
+  "source_commit": "3f8dcf3765c8d5b399d6609d5da1eb05cdb785f4",
+  "kumo_accelerator": "mps",
+  "chronos_host": "Strix Halo Radeon 8060S",
+  "chronos_accelerator": "ROCm FP16",
+  "chronos_model_revision": "82143e8cca0640097599f53020829e66423e1f20"
+}

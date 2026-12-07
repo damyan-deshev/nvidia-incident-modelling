@@ -1,0 +1,52 @@
+{
+  "effective_test_start_utc": "2026-10-12T00:00:00+00:00",
+  "evaluation_cutoff_utc": "2026-11-02T00:00:00+00:00",
+  "graph_features": [
+    "max_error_rate_6h",
+    "max_latency_p95_ms_6h",
+    "max_cpu_percent_6h",
+    "max_memory_percent_6h",
+    "recent_change_count_24h",
+    "high_risk_change_count_24h",
+    "known_planned_change_count_24h",
+    "app_count",
+    "telemetry_coverage"
+  ],
+  "graph_target": "constant false Boolean placeholder",
+  "max_anchors_per_split": 512,
+  "max_companies": 64,
+  "original_test_start_utc": "2026-10-12T00:00:00+00:00",
+  "original_validation_start_utc": "2026-09-24T00:00:00+00:00",
+  "query": "PREDICT feature_rows.target FOR EACH feature_rows.row_id",
+  "selected_companies": 64,
+  "source_seed": 20261204,
+  "source_version": "1.0.0.dev0",
+  "split_column": {
+    "test": 2,
+    "train": 0,
+    "validation": 1
+  },
+  "splits": {
+    "test": {
+      "first_anchor_utc": "2026-10-12T00:00:00+00:00",
+      "last_anchor_utc": "2026-10-29T00:00:00+00:00",
+      "positives": 5,
+      "rows": 512
+    },
+    "train": {
+      "first_anchor_utc": "2026-08-08T00:00:00+00:00",
+      "last_anchor_utc": "2026-09-20T00:00:00+00:00",
+      "positives": 3,
+      "rows": 512
+    },
+    "validation": {
+      "first_anchor_utc": "2026-09-24T00:00:00+00:00",
+      "last_anchor_utc": "2026-10-08T00:00:00+00:00",
+      "positives": 7,
+      "rows": 512
+    }
+  },
+  "status": "prepared",
+  "test_start_adjusted": false,
+  "validation_attribution_window_hours": 72
+}

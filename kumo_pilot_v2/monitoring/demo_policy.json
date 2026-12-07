@@ -1,0 +1,17 @@
+{
+  "name": "Strict per-signal adaptive monitoring",
+  "scope": "local comparator; hourly observations and six-hour window",
+  "baseline": "prior 168 hours excluding latest six, available as of decision cutoff",
+  "detectors": "upward max z-score for error, latency, CPU, memory; two-sided request-count max z-score",
+  "customer_rule": "maximum detector score across every currently reachable service",
+  "threshold_selection": "Three baseline standard deviations per signal, frozen for demo; no validation workload tuning",
+  "persistence": "Immediate detection, no suppression",
+  "missingness": "missing detectors do not assert healthy; report observed detector count",
+  "selection_order": "freeze comparator before examining any demo candidate",
+  "monitoring_baseline_is_simulated": true,
+  "threshold_z": 3.0,
+  "validation_rows": null,
+  "validation_alerts": null,
+  "purpose": "strict demo guard; all relevant service/metric detectors must remain below threshold",
+  "decision_note": "The workload-matched threshold of 40.5024 standard deviations was rejected as a demo guard because it tolerates large deviations. Retained only as an equal-workload benchmark. No demo scenario selected before this correction."
+}

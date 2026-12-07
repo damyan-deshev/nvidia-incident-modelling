@@ -1,0 +1,25 @@
+{
+  "platform": "macOS-27.2-arm64-arm-64bit",
+  "python": "3.12.11",
+  "processor": "arm64",
+  "kumo_source_commit": "3f8dcf3765c8d5b399d6609d5da1eb05cdb785f4",
+  "kumo_source_url": "https://github.com/NVIDIA/kumo-engine/tree/3f8dcf3765c8d5b399d6609d5da1eb05cdb785f4",
+  "runtime_package": "kumo-engine==1.1.0",
+  "chronos_revision": "82143e8cca0640097599f53020829e66423e1f20",
+  "chronos_model_sha256": "ff8ec0605f8fa6114fa8b9a379a016babb547c7dada91c007ac9bea7643a8ccc",
+  "baseline_model_sha256": "01bfd7dbb3a6be63e62c0218aa69720524777f922d4aa4bce6092d037004ce00",
+  "compatibility_fixes": [
+    "manual split column int64",
+    "GNNModelPlan nested in model_architecture.model",
+    "auroc/ap metric names",
+    "internal training-period test split required by Kumo",
+    "Chronos MPS float64 unsupported; use CPU/ROCm"
+  ],
+  "augmented_model_sha256": "045fe864e1ae9586db44173178efff46e21336252f62e2fcae275aab02d772c5",
+  "torch_mac": "2.15.0",
+  "kumo_device": "Apple M4 Pro / MPS",
+  "chronos_device": "AMD Radeon 8060S / ROCm 7.12.0a20260307 / model-native float16",
+  "strix_container": "strix-halo-llm-finetuning",
+  "strix_container_image_id": "c1403abc9b4ee8abb856743a6773ebfb26d7d302ac0325f1b53319767e595ee5",
+  "strix_project_path": "/home/deshev/experiments/nvidia-incident-modelling"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "seed": 20261204,
+  "start_ms": 1785542400000,
+  "days": 90,
+  "n_companies": 30000,
+  "n_apps": 3000,
+  "n_services": 6000,
+  "n_hosts": 3000,
+  "step_minutes": 60,
+  "logs_per_day": 40000,
+  "train_days": 54,
+  "validation_days": 18,
+  "horizon_hours": 24,
+  "burn_in_days": 7
+}

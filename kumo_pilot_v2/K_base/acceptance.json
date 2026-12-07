@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "all_labels_independently_recomputed": true,
+    "incident_families_disjoint": true,
+    "maturity_train": true,
+    "maturity_validation": true,
+    "test_all_calendar": true,
+    "ongoing_not_oracle_filtered": true,
+    "delayed_mapping_before": true,
+    "delayed_mapping_after": true,
+    "future_mapping_invariant": true,
+    "three_message_passing_layers": true,
+    "native_samples_reach_all_seven_tables": true,
+    "stored_encoders_only_training_rows": true,
+    "target_excluded": true,
+    "no_future_statistics_rows": true,
+    "missing_values_preserved": true
+  },
+  "passed": true,
+  "family_counts": {
+    "test": 208,
+    "train": 380,
+    "validation": 149
+  },
+  "training_encoder_counts": {
+    "customers": [
+      90112
+    ],
+    "routes": [
+      966834
+    ],
+    "applications": [
+      95605
+    ],
+    "services": [
+      192619
+    ],
+    "infrastructure": [
+      101880
+    ],
+    "metrics": [
+      953311
+    ],
+    "changes": [
+      19495
+    ]
+  },
+  "ongoing_anchors_retained": 191,
+  "model_graph_layers": 3
+}

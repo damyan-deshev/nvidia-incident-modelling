@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": {
+    "rising_K_base_receipts_clocks_policy": true,
+    "rising_K_base_all_monitoring_quiet": true,
+    "benign_K_base_receipts_clocks_policy": true,
+    "benign_K_base_all_monitoring_quiet": true,
+    "negative_traffic_anomaly_detected": true,
+    "below_threshold_quiet": true,
+    "unavailable_telemetry_invariant": true,
+    "future_event_time_invariant": true
+  },
+  "details": {
+    "rising_K_base": {
+      "stages": 16,
+      "monitoring_max": 2.821165020901695,
+      "monitor_revision_max_difference": 0.0
+    },
+    "benign_K_base": {
+      "stages": 16,
+      "monitoring_max": 1.0693286886819484,
+      "monitor_revision_max_difference": 0.0
+    }
+  }
+}

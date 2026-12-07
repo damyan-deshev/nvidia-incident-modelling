@@ -1,0 +1,81 @@
+{
+  "customer_id": "CO-025214",
+  "T": 1790208000000,
+  "services": [
+    "SERVICE-0000000000000031",
+    "SERVICE-00000000000002E0",
+    "SERVICE-0000000000000AAB",
+    "SERVICE-0000000000000BE9",
+    "SERVICE-0000000000000C04",
+    "SERVICE-0000000000000C1E",
+    "SERVICE-0000000000000C26",
+    "SERVICE-0000000000000C2D",
+    "SERVICE-0000000000000E98",
+    "SERVICE-0000000000001663"
+  ],
+  "z": 2.7,
+  "before": 0.009528730064630508,
+  "after": 0.05492553487420082,
+  "threshold": 0.0547911711037159,
+  "monitor_score": 2.7766567762945225,
+  "monitor_threshold": 3.0,
+  "model_sha256": "553d4ba5cc9298d0e7844d1db981a17f73aef2a36874f654fce41c034a8ef20a",
+  "selection": "First public-ID-hash candidate passing a complete validation-origin moving-clock screen; rising crosses, benign quiet, ordinary and robust monitoring quiet at every step; outcomes unused",
+  "type": "controlled synthetic receipt replacement in six-hour window",
+  "trials": [
+    {
+      "customer": "CO-016295",
+      "passed": false,
+      "checks": [
+        {
+          "weights_unchanged": true,
+          "monitor_quiet_all_steps": true,
+          "starts_below_model_threshold": true,
+          "has_crossing": false,
+          "score_increases": true,
+          "source": "controlled synthetic stream, outcomes unused in generation"
+        },
+        {
+          "weights_unchanged": true,
+          "monitor_quiet_all_steps": true,
+          "starts_below_model_threshold": true,
+          "has_crossing": false,
+          "score_increases": true,
+          "source": "controlled synthetic stream, outcomes unused in generation",
+          "benign_no_alert": true
+        }
+      ]
+    },
+    {
+      "customer": "CO-025214",
+      "passed": true,
+      "checks": [
+        {
+          "weights_unchanged": true,
+          "monitor_quiet_all_steps": true,
+          "starts_below_model_threshold": true,
+          "has_crossing": true,
+          "score_increases": true,
+          "source": "controlled synthetic stream, outcomes unused in generation"
+        },
+        {
+          "weights_unchanged": true,
+          "monitor_quiet_all_steps": true,
+          "starts_below_model_threshold": true,
+          "has_crossing": false,
+          "score_increases": true,
+          "source": "controlled synthetic stream, outcomes unused in generation",
+          "benign_no_alert": true
+        }
+      ]
+    }
+  ],
+  "guard": "max of ordinary mean/std z and robust median/1.4826MAD z",
+  "broad_screen": {
+    "initial": 0.009528720751404762,
+    "peak": 0.054940544068813324,
+    "monitor_peak": 2.7766567762945225,
+    "benign_peak": 0.009533367119729519,
+    "benign_monitor_peak": 1.4021426750702748
+  }
+}

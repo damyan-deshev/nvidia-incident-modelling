@@ -1,0 +1,467 @@
+{
+  "hash": "6d5f47f3f4b0b64636e496c0fd5c5e3d51d3d7aefec3609163fdfb6db21345c5",
+  "tables": {
+    "customers": 2816,
+    "routes": 26866,
+    "applications": 7040,
+    "services": 17216,
+    "infrastructure": 15818,
+    "metrics": 85228,
+    "changes": 1690
+  },
+  "snapshot_id": "7916e7980ca5fe3e44d352726cd1b76d3737ec133a18fd5ed0152c0d07b95e1a@47e8e5d4edbe0832",
+  "audit": [
+    {
+      "T": 1786147200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1936,
+      "metric_max_available": 1786146323915,
+      "executed": 35,
+      "announced": 11
+    },
+    {
+      "T": 1786233600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1786231239155,
+      "executed": 13,
+      "announced": 14
+    },
+    {
+      "T": 1786320000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1942,
+      "metric_max_available": 1786319312443,
+      "executed": 16,
+      "announced": 30
+    },
+    {
+      "T": 1786406400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1942,
+      "metric_max_available": 1786404868934,
+      "executed": 33,
+      "announced": 25
+    },
+    {
+      "T": 1786492800000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1786491448779,
+      "executed": 30,
+      "announced": 18
+    },
+    {
+      "T": 1786579200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1938,
+      "metric_max_available": 1786577743959,
+      "executed": 23,
+      "announced": 15
+    },
+    {
+      "T": 1786665600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1946,
+      "metric_max_available": 1786665268800,
+      "executed": 18,
+      "announced": 18
+    },
+    {
+      "T": 1786752000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1948,
+      "metric_max_available": 1786751917473,
+      "executed": 25,
+      "announced": 10
+    },
+    {
+      "T": 1786838400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1930,
+      "metric_max_available": 1786837597586,
+      "executed": 12,
+      "announced": 8
+    },
+    {
+      "T": 1786924800000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1945,
+      "metric_max_available": 1786923990076,
+      "executed": 11,
+      "announced": 18
+    },
+    {
+      "T": 1787011200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1787010585899,
+      "executed": 21,
+      "announced": 17
+    },
+    {
+      "T": 1787097600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1787096900233,
+      "executed": 18,
+      "announced": 21
+    },
+    {
+      "T": 1787184000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1937,
+      "metric_max_available": 1787181283366,
+      "executed": 31,
+      "announced": 30
+    },
+    {
+      "T": 1787270400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1942,
+      "metric_max_available": 1787269354084,
+      "executed": 33,
+      "announced": 13
+    },
+    {
+      "T": 1787356800000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1941,
+      "metric_max_available": 1787354294565,
+      "executed": 21,
+      "announced": 7
+    },
+    {
+      "T": 1787443200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1948,
+      "metric_max_available": 1787441620809,
+      "executed": 8,
+      "announced": 6
+    },
+    {
+      "T": 1787529600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1945,
+      "metric_max_available": 1787529182125,
+      "executed": 7,
+      "announced": 18
+    },
+    {
+      "T": 1787616000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1942,
+      "metric_max_available": 1787615701993,
+      "executed": 24,
+      "announced": 14
+    },
+    {
+      "T": 1787702400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1940,
+      "metric_max_available": 1787701528534,
+      "executed": 17,
+      "announced": 27
+    },
+    {
+      "T": 1787788800000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1945,
+      "metric_max_available": 1787788798842,
+      "executed": 32,
+      "announced": 17
+    },
+    {
+      "T": 1787875200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1941,
+      "metric_max_available": 1787874900923,
+      "executed": 23,
+      "announced": 22
+    },
+    {
+      "T": 1787961600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1938,
+      "metric_max_available": 1787959180701,
+      "executed": 31,
+      "announced": 6
+    },
+    {
+      "T": 1788048000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1788046567004,
+      "executed": 6,
+      "announced": 6
+    },
+    {
+      "T": 1788134400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1939,
+      "metric_max_available": 1788133318615,
+      "executed": 7,
+      "announced": 28
+    },
+    {
+      "T": 1788220800000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1940,
+      "metric_max_available": 1788220349914,
+      "executed": 39,
+      "announced": 24
+    },
+    {
+      "T": 1788307200000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1945,
+      "metric_max_available": 1788306681149,
+      "executed": 30,
+      "announced": 28
+    },
+    {
+      "T": 1788393600000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1944,
+      "metric_max_available": 1788393355005,
+      "executed": 33,
+      "announced": 18
+    },
+    {
+      "T": 1788480000000,
+      "customers": 64,
+      "routes": 611,
+      "services": 392,
+      "metric_rows": 1937,
+      "metric_max_available": 1788478883627,
+      "executed": 23,
+      "announced": 16
+    },
+    {
+      "T": 1788566400000,
+      "customers": 64,
+      "routes": 611,
+      "services": 391,
+      "metric_rows": 1936,
+      "metric_max_available": 1788566326243,
+      "executed": 22,
+      "announced": 5
+    },
+    {
+      "T": 1788652800000,
+      "customers": 64,
+      "routes": 609,
+      "services": 389,
+      "metric_rows": 1928,
+      "metric_max_available": 1788650579794,
+      "executed": 7,
+      "announced": 14
+    },
+    {
+      "T": 1788739200000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1929,
+      "metric_max_available": 1788737419747,
+      "executed": 15,
+      "announced": 19
+    },
+    {
+      "T": 1788825600000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1925,
+      "metric_max_available": 1788824081571,
+      "executed": 22,
+      "announced": 23
+    },
+    {
+      "T": 1788912000000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1930,
+      "metric_max_available": 1788911921916,
+      "executed": 31,
+      "announced": 29
+    },
+    {
+      "T": 1788998400000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1931,
+      "metric_max_available": 1788997675227,
+      "executed": 36,
+      "announced": 26
+    },
+    {
+      "T": 1789084800000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1931,
+      "metric_max_available": 1789083281977,
+      "executed": 30,
+      "announced": 20
+    },
+    {
+      "T": 1789171200000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1935,
+      "metric_max_available": 1789169518010,
+      "executed": 25,
+      "announced": 10
+    },
+    {
+      "T": 1789257600000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1930,
+      "metric_max_available": 1789256016491,
+      "executed": 15,
+      "announced": 4
+    },
+    {
+      "T": 1789344000000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1932,
+      "metric_max_available": 1789343713239,
+      "executed": 5,
+      "announced": 16
+    },
+    {
+      "T": 1789430400000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1926,
+      "metric_max_available": 1789428131914,
+      "executed": 20,
+      "announced": 20
+    },
+    {
+      "T": 1789516800000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1924,
+      "metric_max_available": 1789516795674,
+      "executed": 26,
+      "announced": 17
+    },
+    {
+      "T": 1789603200000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1929,
+      "metric_max_available": 1789602733447,
+      "executed": 23,
+      "announced": 13
+    },
+    {
+      "T": 1789689600000,
+      "customers": 64,
+      "routes": 609,
+      "services": 390,
+      "metric_rows": 1929,
+      "metric_max_available": 1789689275946,
+      "executed": 19,
+      "announced": 23
+    },
+    {
+      "T": 1789776000000,
+      "customers": 64,
+      "routes": 609,
+      "services": 390,
+      "metric_rows": 1926,
+      "metric_max_available": 1789774529599,
+      "executed": 29,
+      "announced": 6
+    },
+    {
+      "T": 1789862400000,
+      "customers": 64,
+      "routes": 610,
+      "services": 390,
+      "metric_rows": 1941,
+      "metric_max_available": 1789861191448,
+      "executed": 10,
+      "announced": 5
+    }
+  ],
+  "internal_split": {
+    "count": {
+      "0": 2368,
+      "1": 384,
+      "2": 64
+    },
+    "sum": {
+      "0": 17,
+      "1": 2,
+      "2": 1
+    }
+  }
+}

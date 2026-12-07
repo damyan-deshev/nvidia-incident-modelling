@@ -1,0 +1,25 @@
+{
+  "accelerator": "mps",
+  "engine_version": "1.1.0",
+  "excluded": {
+    "feature_rows": [
+      "target"
+    ]
+  },
+  "max_epochs": 1,
+  "metrics": {
+    "test_acc": 0.990234375,
+    "test_loss": 0.26332491636276245,
+    "train_acc": 0.767578125,
+    "train_loss": 0.4863412082195282,
+    "val_acc": 0.986328125,
+    "val_loss": 0.27163267135620117
+  },
+  "num_experiments": 1,
+  "query": "PREDICT feature_rows.target FOR EACH feature_rows.row_id",
+  "refit_full": false,
+  "refit_trainval": false,
+  "run_mode": "fast",
+  "status": "fitted_and_scored",
+  "test_rows": 512
+}

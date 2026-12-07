@@ -1,0 +1,12 @@
+{
+  "name": "Adaptive hourly telemetry monitoring",
+  "scope": "local comparator; hourly observations and six-hour window",
+  "baseline": "prior 168 hours excluding latest six, available as of decision cutoff",
+  "detectors": "upward max z-score for error, latency, CPU, memory; two-sided request-count max z-score",
+  "customer_rule": "maximum detector score across every currently reachable service",
+  "threshold_selection": "99th percentile of all-calendar validation scores, higher interpolation; same nominal workload policy as Kumo",
+  "persistence": "one evaluation; no duration suppression",
+  "missingness": "missing detectors do not assert healthy; report observed detector count",
+  "selection_order": "freeze comparator before examining any demo candidate",
+  "monitoring_baseline_is_simulated": true
+}

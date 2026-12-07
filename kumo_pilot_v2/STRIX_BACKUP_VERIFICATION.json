@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-06T00:07:23.087378+00:00",
+  "host": "Strix Halo",
+  "path": "/home/deshev/experiments/nvidia-incident-modelling/pilot_v2_release",
+  "passed": true,
+  "models": {
+    "K_base": {
+      "model_sha256": "553d4ba5cc9298d0e7844d1db981a17f73aef2a36874f654fce41c034a8ef20a",
+      "matches_frozen_policy": true
+    },
+    "K_base_seed20261205": {
+      "model_sha256": "8b399603eca3008852a155ffed72691b8f1c84935b05218cf90f9a7ef5691bbc",
+      "matches_frozen_policy": true
+    },
+    "K_base_seed20261206": {
+      "model_sha256": "e70498830a54fc5353bd7319595756b28542bfccc3f88a20d53bff2db32f1ade",
+      "matches_frozen_policy": true
+    },
+    "K_plus_chronos": {
+      "model_sha256": "0cccee99a34d00c538b1aa2ab909c3e0c49ff4f105a194f58053e71803d836fe",
+      "matches_frozen_policy": true
+    },
+    "K_plus_chronos_seed20261205": {
+      "model_sha256": "6aae6f4bc9c8625b5de7054758e5dcdbd51b8cf94c2ddc63df85699681f65187",
+      "matches_frozen_policy": true
+    },
+    "K_plus_chronos_seed20261206": {
+      "model_sha256": "0dd3e2cf5f570d07394f1bd75e300f45a8f9a4903ae35e84a998b727be9d1e99",
+      "matches_frozen_policy": true
+    }
+  }
+}

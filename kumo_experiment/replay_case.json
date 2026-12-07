@@ -1,0 +1,59 @@
+{
+  "selection": "minimum SHA256(change_id + customer_id), public receipts only",
+  "customer_id": "CO-001490",
+  "T": 1792022400000,
+  "horizon_end_ms": 1792108800000,
+  "mode": "fixed_T_receipt_release",
+  "withheld": [
+    "CHG-00025436",
+    "TM-001794-01798",
+    "TM-001794-01799"
+  ],
+  "receipts": [
+    {
+      "kind": "change",
+      "record": {
+        "change_id": "CHG-00025436",
+        "service_id": "SERVICE-0000000000000702",
+        "planned_start_ms": 1792003921872,
+        "announced_ms": 1791855282676,
+        "executed_ms": 1792000964265,
+        "available_at_ms": 1792000979819,
+        "change_type": "schema_migration",
+        "risk_class": "low",
+        "rollout_fraction": 0.7106345891952515,
+        "team": "platform-team-18"
+      }
+    },
+    {
+      "kind": "telemetry",
+      "record": {
+        "telemetry_id": "TM-001794-01798",
+        "service_id": "SERVICE-0000000000000702",
+        "timestamp_ms": 1792015200000,
+        "available_at_ms": 1792015395571,
+        "request_count": 527,
+        "error_rate": 0.0005672849365510046,
+        "latency_p95_ms": 199.56703186035156,
+        "cpu_percent": 19.844823837280273,
+        "memory_percent": 52.46488952636719,
+        "day": "2026-10-14"
+      }
+    },
+    {
+      "kind": "telemetry",
+      "record": {
+        "telemetry_id": "TM-001794-01799",
+        "service_id": "SERVICE-0000000000000702",
+        "timestamp_ms": 1792018800000,
+        "available_at_ms": 1792019047657,
+        "request_count": 505,
+        "error_rate": 0.0007052618311718106,
+        "latency_p95_ms": 207.22756958007812,
+        "cpu_percent": 22.746429443359375,
+        "memory_percent": 50.316619873046875,
+        "day": "2026-10-14"
+      }
+    }
+  ]
+}

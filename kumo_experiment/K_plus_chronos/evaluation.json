@@ -1,0 +1,104 @@
+{
+  "validation": {
+    "rows": 960,
+    "positives": 8,
+    "prevalence": 0.008333333333333333,
+    "average_precision": 0.016199808852909024,
+    "roc_auc": 0.4389443277310924,
+    "brier": 0.008263892749655543,
+    "log_loss": 0.04819459055741942,
+    "alerts": 10,
+    "true_alerts": 0,
+    "false_alerts": 10,
+    "alert_rate": 0.010416666666666666,
+    "precision": 0.0,
+    "recall": 0.0,
+    "daily_top_1pct": {
+      "alerts": 15,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "family": {
+      "count": 8,
+      "alerted": 0,
+      "recall": 0.0,
+      "median_best_daily_lead_hours": null,
+      "daily_budget_recall": 0.0
+    },
+    "calibration_bins": [
+      {
+        "n": 960,
+        "mean_score": 0.008324670605361462,
+        "observed": 0.008333333333333333
+      }
+    ]
+  },
+  "test": {
+    "rows": 1152,
+    "positives": 17,
+    "prevalence": 0.014756944444444444,
+    "average_precision": 0.025059533980776875,
+    "roc_auc": 0.5946100025913448,
+    "brier": 0.014580204077114125,
+    "log_loss": 0.07887934558974169,
+    "alerts": 14,
+    "true_alerts": 1,
+    "false_alerts": 13,
+    "alert_rate": 0.012152777777777778,
+    "precision": 0.07142857142857142,
+    "recall": 0.058823529411764705,
+    "daily_top_1pct": {
+      "alerts": 18,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "family": {
+      "count": 16,
+      "alerted": 1,
+      "recall": 0.0625,
+      "median_best_daily_lead_hours": 4.720263888888889,
+      "daily_budget_recall": 0.0
+    },
+    "calibration_bins": [
+      {
+        "n": 1152,
+        "mean_score": 0.00832508597522974,
+        "observed": 0.014756944444444444
+      }
+    ]
+  },
+  "test_family_separated": {
+    "rows": 1152,
+    "positives": 17,
+    "prevalence": 0.014756944444444444,
+    "average_precision": 0.025059533980776875,
+    "roc_auc": 0.5946100025913448,
+    "brier": 0.014580204077114125,
+    "log_loss": 0.07887934558974169,
+    "alerts": 14,
+    "true_alerts": 1,
+    "false_alerts": 13,
+    "alert_rate": 0.012152777777777778,
+    "precision": 0.07142857142857142,
+    "recall": 0.058823529411764705,
+    "daily_top_1pct": {
+      "alerts": 18,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "family": {
+      "count": 16,
+      "alerted": 1,
+      "recall": 0.0625,
+      "median_best_daily_lead_hours": 4.720263888888889,
+      "daily_budget_recall": 0.0
+    },
+    "calibration_bins": [
+      {
+        "n": 1152,
+        "mean_score": 0.00832508597522974,
+        "observed": 0.014756944444444444
+      }
+    ]
+  }
+}

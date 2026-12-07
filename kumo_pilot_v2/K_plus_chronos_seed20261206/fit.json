@@ -1,0 +1,17 @@
+{
+  "seconds": 530.5221008746885,
+  "metrics": {
+    "val_loss": 0.05369711294770241,
+    "val_ap": 0.02312268689274788,
+    "val_auroc": 0.6744002103805542,
+    "test_loss": 0.05536303669214249,
+    "test_ap": 0.027421770617365837,
+    "test_auroc": 0.7415838837623596,
+    "train_loss": 0.05377138778567314,
+    "train_ap": 0.037228599190711975,
+    "train_auroc": 0.7514883279800415
+  },
+  "original_bundle": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_pilot_v2/K_plus_chronos_seed20261206/scratch/trainers/7d61d0ce5da54db1b96b72ef9682b44a/runs/7d61d0ce5da54db1b96b72ef9682b44a-fit-48b2a70e9c1748d2964d6e4efceebd6f/published-model",
+  "accelerator": "mps",
+  "engine": "1.1.0"
+}

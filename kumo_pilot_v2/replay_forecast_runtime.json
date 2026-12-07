@@ -1,0 +1,268 @@
+{
+  "host": "Strix Halo",
+  "scenario_steps": 32,
+  "unique_input_manifests": 29,
+  "fresh_origins_measured": 29,
+  "native_unique_seconds": 985.3523057928542,
+  "actual_queue_forecast_projection_seconds": 1069.775398556958,
+  "fresh_forecast_projection_median_seconds": 36.59359311196022,
+  "fresh_forecast_projection_p95_seconds": 37.49288102260325,
+  "rows": [
+    {
+      "stage": 0,
+      "T": 1790208000000,
+      "cache_key": "a1fb5459fb807f713c5f6b9b5ab2dc32078c98bfac7f27f582d95f99fad2992b",
+      "forecast_and_projection_seconds": 37.842571582994424,
+      "native_inference_seconds": 33.72587503195973,
+      "scenario": "rising"
+    },
+    {
+      "stage": 1,
+      "T": 1790208300000,
+      "cache_key": "4387901786bd0d152c081e7d39ec76b934ee067460600686e63215e93ddfa098",
+      "forecast_and_projection_seconds": 35.91208157700021,
+      "native_inference_seconds": 33.46067155303899,
+      "scenario": "rising"
+    },
+    {
+      "stage": 2,
+      "T": 1790211900000,
+      "cache_key": "353fd73c7f3b64d9619d64212f08e3fd6586d6de22835c02031d8b6c570212b6",
+      "forecast_and_projection_seconds": 36.04698062402895,
+      "native_inference_seconds": 33.505803250998724,
+      "scenario": "rising"
+    },
+    {
+      "stage": 3,
+      "T": 1790215500000,
+      "cache_key": "bd95e863c512909cc16cc1494f27833a0cd17db79609b391b8ce973f924478df",
+      "forecast_and_projection_seconds": 36.049751530983485,
+      "native_inference_seconds": 33.61191226198571,
+      "scenario": "rising"
+    },
+    {
+      "stage": 4,
+      "T": 1790219100000,
+      "cache_key": "d652036a5f41b369da14f29f595cb6515fabab64d15e97cf927199e573a9d462",
+      "forecast_and_projection_seconds": 36.11681859300006,
+      "native_inference_seconds": 33.63946264900733,
+      "scenario": "rising"
+    },
+    {
+      "stage": 5,
+      "T": 1790222700000,
+      "cache_key": "92add9ca0781977580c81fb8f5e35ed2e64d6ff267470aab312f10a842040f0f",
+      "forecast_and_projection_seconds": 36.439269240014255,
+      "native_inference_seconds": 33.94829918502364,
+      "scenario": "rising"
+    },
+    {
+      "stage": 6,
+      "T": 1790226300000,
+      "cache_key": "5223426320e98a9b1000926977c9250ba823f7fea839b89cc1059d6678226871",
+      "forecast_and_projection_seconds": 36.319680611020885,
+      "native_inference_seconds": 33.75970656197751,
+      "scenario": "rising"
+    },
+    {
+      "stage": 7,
+      "T": 1790229900000,
+      "cache_key": "0b410c7a6edacec41e74fe5f5b397ee0bd54b3deeb3d1ed3ae3ef273daf23ffe",
+      "forecast_and_projection_seconds": 36.35928049997892,
+      "native_inference_seconds": 33.81365465599811,
+      "scenario": "rising"
+    },
+    {
+      "stage": 8,
+      "T": 1790233500000,
+      "cache_key": "911776c08d8b12b9f908865bd8df1c91641d6c2bc8c96902dbe562573b7b31cc",
+      "forecast_and_projection_seconds": 36.5475531850243,
+      "native_inference_seconds": 33.932109224027954,
+      "scenario": "rising"
+    },
+    {
+      "stage": 9,
+      "T": 1790237100000,
+      "cache_key": "c7f023962a6b4139007a48292c2cc70f009d42f358f63ce470bd1277b48b5d63",
+      "forecast_and_projection_seconds": 36.58460510900477,
+      "native_inference_seconds": 34.05249987996649,
+      "scenario": "rising"
+    },
+    {
+      "stage": 10,
+      "T": 1790240700000,
+      "cache_key": "645f880ec21faac567f77daf0daf8bc44f7820eb12b30bd26283f8e04cb6caf0",
+      "forecast_and_projection_seconds": 36.87483264901675,
+      "native_inference_seconds": 34.335851843992714,
+      "scenario": "rising"
+    },
+    {
+      "stage": 11,
+      "T": 1790244300000,
+      "cache_key": "fe8998b312f465caf0d0230b03936b5f07f78746372f314f1329d478abc6b5a1",
+      "forecast_and_projection_seconds": 36.57879417896038,
+      "native_inference_seconds": 34.0337993230205,
+      "scenario": "rising"
+    },
+    {
+      "stage": 12,
+      "T": 1790247900000,
+      "cache_key": "2f7b5c81f6e4b3511807529da167c1b6c5ea188649de0ad127e2c3cc4c949dbe",
+      "forecast_and_projection_seconds": 36.68948410399025,
+      "native_inference_seconds": 34.06318710697815,
+      "scenario": "rising"
+    },
+    {
+      "stage": 13,
+      "T": 1790251500000,
+      "cache_key": "fc60d83519511d16e65b7375bb2a14472f8d496982e9561eeb104db592047e43",
+      "forecast_and_projection_seconds": 36.50387087499257,
+      "native_inference_seconds": 33.931035897985566,
+      "scenario": "rising"
+    },
+    {
+      "stage": 14,
+      "T": 1790255100000,
+      "cache_key": "9916442ecd9cfc489bd5e782ac4d332498a495135c170cd000147a620fdc47ab",
+      "forecast_and_projection_seconds": 36.59026108699618,
+      "native_inference_seconds": 34.00578479398973,
+      "scenario": "rising"
+    },
+    {
+      "stage": 15,
+      "T": 1790258700000,
+      "cache_key": "caa5cc7d10676e92fa4abe4c3e4f61ceb62847fc1ec1eca25d636e99dadb8a0d",
+      "forecast_and_projection_seconds": 36.86645370500628,
+      "native_inference_seconds": 34.28235825401498,
+      "scenario": "rising"
+    },
+    {
+      "stage": 0,
+      "T": 1790208000000,
+      "cache_key": "a1fb5459fb807f713c5f6b9b5ab2dc32078c98bfac7f27f582d95f99fad2992b",
+      "forecast_and_projection_seconds": 2.1198907979996875,
+      "native_inference_seconds": 33.72587503195973,
+      "scenario": "benign"
+    },
+    {
+      "stage": 1,
+      "T": 1790208300000,
+      "cache_key": "4387901786bd0d152c081e7d39ec76b934ee067460600686e63215e93ddfa098",
+      "forecast_and_projection_seconds": 2.0475714780041017,
+      "native_inference_seconds": 33.46067155303899,
+      "scenario": "benign"
+    },
+    {
+      "stage": 2,
+      "T": 1790211900000,
+      "cache_key": "353fd73c7f3b64d9619d64212f08e3fd6586d6de22835c02031d8b6c570212b6",
+      "forecast_and_projection_seconds": 2.0490577520104125,
+      "native_inference_seconds": 33.505803250998724,
+      "scenario": "benign"
+    },
+    {
+      "stage": 3,
+      "T": 1790215500000,
+      "cache_key": "5b7ca4a591dbc4bbfed9b70f8c092e485e061b2dd3ee33ea4426af2555d8c1f6",
+      "forecast_and_projection_seconds": 38.77141135104466,
+      "native_inference_seconds": 34.36602524400223,
+      "scenario": "benign"
+    },
+    {
+      "stage": 4,
+      "T": 1790219100000,
+      "cache_key": "9cd78d6dadd5a7926ddcca6ce7a22f0315a2285885d633e6331a55aa9f2446e1",
+      "forecast_and_projection_seconds": 36.51709313399624,
+      "native_inference_seconds": 33.94508134905482,
+      "scenario": "benign"
+    },
+    {
+      "stage": 5,
+      "T": 1790222700000,
+      "cache_key": "6298fe16b92813128627fbabfc0e826e551ba5b8493a1d88cc989c2862c520d3",
+      "forecast_and_projection_seconds": 36.50436785700731,
+      "native_inference_seconds": 33.92990849097259,
+      "scenario": "benign"
+    },
+    {
+      "stage": 6,
+      "T": 1790226300000,
+      "cache_key": "c0a93964524742258d6657c1156a6c81f12fef450e241d239610d05a1b60c375",
+      "forecast_and_projection_seconds": 36.77327810000861,
+      "native_inference_seconds": 33.97869694500696,
+      "scenario": "benign"
+    },
+    {
+      "stage": 7,
+      "T": 1790229900000,
+      "cache_key": "b8165d523a46fd490b32193b56d9e2c669069c1f84287e95b7f9f82e6466a0bc",
+      "forecast_and_projection_seconds": 36.59359311196022,
+      "native_inference_seconds": 33.99638663697988,
+      "scenario": "benign"
+    },
+    {
+      "stage": 8,
+      "T": 1790233500000,
+      "cache_key": "54587d49ad5612fbd2d67ebeded8465d5a7251b3a9b067eb0cb94d8710bb5557",
+      "forecast_and_projection_seconds": 36.65725447295699,
+      "native_inference_seconds": 34.05693326500477,
+      "scenario": "benign"
+    },
+    {
+      "stage": 9,
+      "T": 1790237100000,
+      "cache_key": "9b1076dfe105071909fbde14f3fddde5a5672544c39b9e9f5cd1f0333af932d7",
+      "forecast_and_projection_seconds": 36.64045519602951,
+      "native_inference_seconds": 34.058162688976154,
+      "scenario": "benign"
+    },
+    {
+      "stage": 10,
+      "T": 1790240700000,
+      "cache_key": "783de97602d52fd9e5d2b89ccc68911b9dc25b9ad0dd88a3d0bcf63a08a487a5",
+      "forecast_and_projection_seconds": 36.66232190496521,
+      "native_inference_seconds": 34.07199764996767,
+      "scenario": "benign"
+    },
+    {
+      "stage": 11,
+      "T": 1790244300000,
+      "cache_key": "04f60fe066ec093187d56e2574329e7b9d94ecb77779d792e909ab3a55fa6e5f",
+      "forecast_and_projection_seconds": 36.96834518201649,
+      "native_inference_seconds": 34.33522897999501,
+      "scenario": "benign"
+    },
+    {
+      "stage": 12,
+      "T": 1790247900000,
+      "cache_key": "357ce3521fbeb11ac5f704e7924270b4bec3a570d2fe7d8a32992e8ae8468e1a",
+      "forecast_and_projection_seconds": 36.72402417199919,
+      "native_inference_seconds": 34.05076085100882,
+      "scenario": "benign"
+    },
+    {
+      "stage": 13,
+      "T": 1790251500000,
+      "cache_key": "192f9ed8bb3dff2dd520ce7cf7f387185513971bde4de12e24c927618ac9cd2b",
+      "forecast_and_projection_seconds": 36.79757992096711,
+      "native_inference_seconds": 34.13370024895994,
+      "scenario": "benign"
+    },
+    {
+      "stage": 14,
+      "T": 1790255100000,
+      "cache_key": "b175ec0e40a64e8d0d4fe36519de2ef06e006b5a66d57a12fa1df159210af3d7",
+      "forecast_and_projection_seconds": 36.779267471982166,
+      "native_inference_seconds": 34.14949581795372,
+      "scenario": "benign"
+    },
+    {
+      "stage": 15,
+      "T": 1790258700000,
+      "cache_key": "891b40c2b0afa88ea69ca3662201e81844e3c5c8d427feecf2f9178b24b7983c",
+      "forecast_and_projection_seconds": 36.84759750199737,
+      "native_inference_seconds": 34.177916151005775,
+      "scenario": "benign"
+    }
+  ]
+}

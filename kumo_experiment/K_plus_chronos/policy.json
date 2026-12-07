@@ -1,0 +1,11 @@
+{
+  "calibration": {
+    "slope": 0.8826237916946411,
+    "intercept": -0.1689419448375702,
+    "method": "validation_logit"
+  },
+  "threshold": 0.008453872986137867,
+  "comparison": ">=",
+  "selected_on": "mature external validation",
+  "model_sha256": "045fe864e1ae9586db44173178efff46e21336252f62e2fcae275aab02d772c5"
+}

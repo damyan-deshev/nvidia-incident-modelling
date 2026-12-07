@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "backtest_has_77_origins": true,
+    "all_referenced_cache_entries_present": true,
+    "content_and_temporal_checks": true,
+    "all_augmented_features_finite": true
+  },
+  "metrics": {
+    "cache_entries": 117,
+    "service_origins": 516642,
+    "input_cells": 433979280,
+    "missing_input_cells": 4883671,
+    "forecast_cells": 201490380,
+    "quantile_pairs": 134326920,
+    "quantile_crossings": 0,
+    "input_missing_fraction": 0.011253235407920857,
+    "quantile_crossing_fraction": 0.0
+  },
+  "failures": []
+}

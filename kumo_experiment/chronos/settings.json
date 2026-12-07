@@ -1,0 +1,23 @@
+{
+  "model": "amazon/chronos-3-base",
+  "revision": "82143e8cca0640097599f53020829e66423e1f20",
+  "package": "3.0.0",
+  "context": 168,
+  "horizon": 24,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "cross_learning": false,
+  "batch_size": 128,
+  "symmetric_averaging": false,
+  "context_upsampling": false,
+  "trend_differencing": false,
+  "snap_integers": false,
+  "clip_nonnegative": false,
+  "nan_context_fallback": null,
+  "dtype": "float16",
+  "features": "native max q10/q50/q90 for five metrics; request native sum q10/q50/q90; input coverage",
+  "version": 1
+}

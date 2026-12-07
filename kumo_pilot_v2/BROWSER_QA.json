@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-06T00:12:34.173376+00:00",
+  "browser": "IAB",
+  "url": "http://127.0.0.1:8875/",
+  "customer_id": "CO-025214",
+  "checks": {
+    "rising_all_16_live_stages": true,
+    "rising_live_matches_saved": true,
+    "benign_all_16_live_stages": true,
+    "benign_live_matches_saved": true,
+    "augmented_rising_live_matches_saved": true,
+    "augmented_benign_live_matches_saved": true
+  },
+  "details": {
+    "rising": {
+      "stages": 16,
+      "live_alert_stages": [
+        4
+      ],
+      "peak": 0.05492553487420082,
+      "total_process_seconds": [
+        7.533432791940868,
+        7.44964566687122,
+        7.369761417154223,
+        6.627905709203333,
+        5.751766334287822,
+        5.853224500082433,
+        7.34764500008896,
+        7.347315708640963,
+        7.35803170921281,
+        6.589871207717806,
+        5.773395625408739,
+        5.760065082926303,
+        7.571651792153716,
+        8.40597629128024,
+        7.3862087917514145,
+        6.476526542101055
+      ]
+    },
+    "benign": {
+      "stages": 16,
+      "live_alert_stages": [],
+      "peak": 0.00962172169238329,
+      "total_process_seconds": [
+        8.059090957976878,
+        8.405603041872382,
+        9.503720374777913,
+        7.752252708189189,
+        6.674997250083834,
+        6.690310916863382,
+        7.8174867909401655,
+        8.031245249789208,
+        8.041479083243757,
+        6.838766499888152,
+        6.388646999839693,
+        5.906236875336617,
+        7.495217458810657,
+        7.444728540722281,
+        6.762226584367454,
+        5.888161625247449
+      ]
+    },
+    "augmented_rising": {
+      "arm": "K_plus_chronos",
+      "kind": "rising",
+      "stage": 5,
+      "T": 1790222700000,
+      "score": 0.11738545447587967,
+      "threshold": 0.08748128265142441,
+      "alert": true,
+      "monitor_score": 2.500000000000002,
+      "monitor_threshold": 3.0,
+      "monitor_alert": false,
+      "seconds": 4.378068833146244,
+      "model_sha256": "0cccee99a34d00c538b1aa2ab909c3e0c49ff4f105a194f58053e71803d836fe",
+      "input_hash": "4fb919983e1e278eb474c9fb512520bf076fea7ecee2e453602af237ba26b2a2",
+      "actual_inference": true,
+      "generated_at": "2026-12-06T00:10:52.141617+00:00",
+      "customer_id": "CO-025214",
+      "total_process_seconds": 7.797811541706324
+    },
+    "augmented_benign": {
+      "arm": "K_plus_chronos",
+      "kind": "benign",
+      "stage": 5,
+      "T": 1790222700000,
+      "score": 0.009129061363637447,
+      "threshold": 0.08748128265142441,
+      "alert": false,
+      "monitor_score": 1.2906474278036173,
+      "monitor_threshold": 3.0,
+      "monitor_alert": false,
+      "seconds": 4.394184624776244,
+      "model_sha256": "0cccee99a34d00c538b1aa2ab909c3e0c49ff4f105a194f58053e71803d836fe",
+      "input_hash": "c93be43dc2df52977dfcb3c5c2a98037fa92f6f918a4436a3883c38fd9f196ff",
+      "actual_inference": true,
+      "generated_at": "2026-12-06T00:11:17.955855+00:00",
+      "customer_id": "CO-025214",
+      "total_process_seconds": 7.766738417092711
+    }
+  },
+  "observed_ui": [
+    "Rising autoplay completed 16 stages; Telemetry 3 showed 5.49% and customer alarm, monitoring 1.90 sigma and no alarm",
+    "Benign autoplay completed 16 stages without alarm",
+    "Scenario selector and recorded slider verified",
+    "Topology, physical latency/error-rate values visually inspected",
+    "Initial-state button independently reran stage zero for both scenarios",
+    "Measured 12 versus 28 comparison, 378 alerts each, 11 versus 23 families and false alert counts verified in rendered UI",
+    "Augmented option enabled; live rising stage5 showed11.74%, customer alarm, monitoring2.50sigma with no monitoring alarm",
+    "Augmented same-clock benign control showed0.91%, no customer alarm"
+  ],
+  "augmented_ui": "verified actual inference for rising first alert and same-clock benign control",
+  "passed": true
+}

@@ -1,0 +1,19 @@
+{
+  "arm": "K_base",
+  "kind": "rising",
+  "stage": 4,
+  "T": 1790219100000,
+  "score": 0.05492553487420082,
+  "threshold": 0.0547911711037159,
+  "alert": true,
+  "monitor_score": 1.9000000000000008,
+  "monitor_threshold": 3.0,
+  "monitor_alert": false,
+  "seconds": 4.7478664591908455,
+  "model_sha256": "553d4ba5cc9298d0e7844d1db981a17f73aef2a36874f654fce41c034a8ef20a",
+  "input_hash": "1e6dc1fa9dae889c25cac24a5d6f3fc4026d2022a2b475628706d5335d598bc4",
+  "actual_inference": true,
+  "generated_at": "2026-12-06T09:01:22.083616+00:00",
+  "customer_id": "CO-025214",
+  "total_process_seconds": 25.50217816606164
+}

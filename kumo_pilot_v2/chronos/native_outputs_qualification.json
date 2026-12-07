@@ -1,0 +1,20 @@
+{
+  "reference_cache": "2de3dd405441907330bf713c49876cc52dcb0236ea35d25799f686333b9277f7",
+  "services": 4355,
+  "seconds": 34.971494554018136,
+  "original_seconds": 98.91873703000601,
+  "checks": {
+    "steps": {
+      "max_absolute_difference": 0.0,
+      "exact": true
+    },
+    "max": {
+      "max_absolute_difference": 0.0,
+      "exact": true
+    },
+    "sum": {
+      "max_absolute_difference": 0.0,
+      "exact": true
+    }
+  }
+}

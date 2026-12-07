@@ -1,0 +1,314 @@
+[
+  {
+    "nodes": {
+      "infrastructure": 998,
+      "changes": 73,
+      "applications": 351,
+      "routes": 8620,
+      "customers": 128,
+      "services": 998,
+      "metrics": 4946,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1351,
+      "customers|rev_customer_id|routes": 1351,
+      "routes|application_id|applications": 2480,
+      "applications|rev_application_id|routes": 1351,
+      "routes|service_key|services": 5719,
+      "services|rev_service_key|routes": 1351,
+      "routes|infra_id|infrastructure": 7124,
+      "infrastructure|rev_infra_id|routes": 1351,
+      "metrics|service_key|services": 4946,
+      "changes|service_key|services": 73,
+      "services|rev_service_key|changes": 0,
+      "services|rev_service_key|metrics": 0
+    }
+  },
+  {
+    "nodes": {
+      "routes": 8596,
+      "metrics": 4805,
+      "infrastructure": 971,
+      "customers": 128,
+      "applications": 344,
+      "services": 971,
+      "changes": 49,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1318,
+      "customers|rev_customer_id|routes": 1318,
+      "routes|application_id|applications": 2508,
+      "applications|rev_application_id|routes": 1318,
+      "routes|service_key|services": 5790,
+      "services|rev_service_key|routes": 1318,
+      "routes|infra_id|infrastructure": 6985,
+      "infrastructure|rev_infra_id|routes": 1318,
+      "metrics|service_key|services": 4805,
+      "changes|service_key|services": 49,
+      "services|rev_service_key|changes": 0,
+      "services|rev_service_key|metrics": 0
+    }
+  },
+  {
+    "nodes": {
+      "applications": 368,
+      "infrastructure": 1039,
+      "metrics": 5141,
+      "routes": 9176,
+      "customers": 128,
+      "services": 1040,
+      "changes": 111,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1410,
+      "customers|rev_customer_id|routes": 1410,
+      "routes|application_id|applications": 2700,
+      "applications|rev_application_id|routes": 1410,
+      "routes|service_key|services": 6183,
+      "services|rev_service_key|routes": 1410,
+      "routes|infra_id|infrastructure": 7513,
+      "infrastructure|rev_infra_id|routes": 1410,
+      "metrics|service_key|services": 5141,
+      "changes|service_key|services": 111,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "infrastructure": 1026,
+      "routes": 9112,
+      "applications": 364,
+      "metrics": 5097,
+      "services": 1028,
+      "changes": 102,
+      "customers": 128,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1394,
+      "customers|rev_customer_id|routes": 1394,
+      "routes|application_id|applications": 2630,
+      "applications|rev_application_id|routes": 1394,
+      "routes|service_key|services": 6102,
+      "services|rev_service_key|routes": 1394,
+      "routes|infra_id|infrastructure": 7379,
+      "infrastructure|rev_infra_id|routes": 1394,
+      "metrics|service_key|services": 5097,
+      "changes|service_key|services": 102,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "infrastructure": 1033,
+      "changes": 96,
+      "customers": 128,
+      "metrics": 5116,
+      "routes": 9063,
+      "services": 1036,
+      "applications": 373,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1414,
+      "customers|rev_customer_id|routes": 1414,
+      "routes|application_id|applications": 2724,
+      "applications|rev_application_id|routes": 1414,
+      "routes|service_key|services": 6098,
+      "services|rev_service_key|routes": 1414,
+      "routes|infra_id|infrastructure": 7366,
+      "infrastructure|rev_infra_id|routes": 1414,
+      "metrics|service_key|services": 5116,
+      "changes|service_key|services": 96,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "metrics": 4763,
+      "applications": 350,
+      "services": 964,
+      "changes": 115,
+      "customers": 128,
+      "infrastructure": 963,
+      "routes": 8401,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1315,
+      "customers|rev_customer_id|routes": 1315,
+      "routes|application_id|applications": 2496,
+      "applications|rev_application_id|routes": 1315,
+      "routes|service_key|services": 5656,
+      "services|rev_service_key|routes": 1315,
+      "routes|infra_id|infrastructure": 6879,
+      "infrastructure|rev_infra_id|routes": 1315,
+      "metrics|service_key|services": 4763,
+      "changes|service_key|services": 115,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "metrics": 5135,
+      "customers": 128,
+      "services": 1036,
+      "applications": 369,
+      "infrastructure": 1035,
+      "changes": 105,
+      "routes": 8929,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1407,
+      "customers|rev_customer_id|routes": 1407,
+      "routes|application_id|applications": 2606,
+      "applications|rev_application_id|routes": 1407,
+      "routes|service_key|services": 5919,
+      "services|rev_service_key|routes": 1407,
+      "routes|infra_id|infrastructure": 7356,
+      "infrastructure|rev_infra_id|routes": 1407,
+      "metrics|service_key|services": 5135,
+      "changes|service_key|services": 105,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "changes": 102,
+      "metrics": 5115,
+      "routes": 9306,
+      "infrastructure": 1034,
+      "applications": 370,
+      "customers": 128,
+      "services": 1035,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1406,
+      "customers|rev_customer_id|routes": 1406,
+      "routes|application_id|applications": 2698,
+      "applications|rev_application_id|routes": 1406,
+      "routes|service_key|services": 6229,
+      "services|rev_service_key|routes": 1406,
+      "routes|infra_id|infrastructure": 7516,
+      "infrastructure|rev_infra_id|routes": 1406,
+      "metrics|service_key|services": 5115,
+      "changes|service_key|services": 102,
+      "services|rev_service_key|changes": 0,
+      "services|rev_service_key|metrics": 0
+    }
+  },
+  {
+    "nodes": {
+      "services": 991,
+      "routes": 8675,
+      "infrastructure": 991,
+      "customers": 128,
+      "changes": 111,
+      "applications": 360,
+      "metrics": 4912,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1352,
+      "customers|rev_customer_id|routes": 1352,
+      "routes|application_id|applications": 2602,
+      "applications|rev_application_id|routes": 1352,
+      "routes|service_key|services": 5836,
+      "services|rev_service_key|routes": 1352,
+      "routes|infra_id|infrastructure": 7080,
+      "infrastructure|rev_infra_id|routes": 1352,
+      "metrics|service_key|services": 4912,
+      "changes|service_key|services": 111,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "metrics": 4805,
+      "applications": 353,
+      "infrastructure": 967,
+      "services": 968,
+      "customers": 128,
+      "routes": 8520,
+      "changes": 121,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1321,
+      "customers|rev_customer_id|routes": 1321,
+      "routes|application_id|applications": 2568,
+      "applications|rev_application_id|routes": 1321,
+      "routes|service_key|services": 5686,
+      "services|rev_service_key|routes": 1321,
+      "routes|infra_id|infrastructure": 6902,
+      "infrastructure|rev_infra_id|routes": 1321,
+      "metrics|service_key|services": 4805,
+      "changes|service_key|services": 121,
+      "services|rev_service_key|metrics": 0,
+      "services|rev_service_key|changes": 0
+    }
+  },
+  {
+    "nodes": {
+      "customers": 128,
+      "changes": 96,
+      "applications": 379,
+      "services": 1038,
+      "metrics": 5138,
+      "infrastructure": 1037,
+      "routes": 9251,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1419,
+      "customers|rev_customer_id|routes": 1419,
+      "routes|application_id|applications": 2750,
+      "applications|rev_application_id|routes": 1419,
+      "routes|service_key|services": 6157,
+      "services|rev_service_key|routes": 1419,
+      "routes|infra_id|infrastructure": 7445,
+      "infrastructure|rev_infra_id|routes": 1419,
+      "metrics|service_key|services": 5138,
+      "changes|service_key|services": 96,
+      "services|rev_service_key|changes": 0,
+      "services|rev_service_key|metrics": 0
+    }
+  },
+  {
+    "nodes": {
+      "customers": 128,
+      "metrics": 4891,
+      "infrastructure": 987,
+      "changes": 87,
+      "routes": 8788,
+      "applications": 358,
+      "services": 989,
+      "train_table": 128
+    },
+    "edges": {
+      "routes|customer_id|customers": 1353,
+      "customers|rev_customer_id|routes": 1353,
+      "routes|application_id|applications": 2567,
+      "applications|rev_application_id|routes": 1353,
+      "routes|service_key|services": 5759,
+      "services|rev_service_key|routes": 1353,
+      "routes|infra_id|infrastructure": 7099,
+      "infrastructure|rev_infra_id|routes": 1353,
+      "metrics|service_key|services": 4891,
+      "changes|service_key|services": 87,
+      "services|rev_service_key|changes": 0,
+      "services|rev_service_key|metrics": 0
+    }
+  }
+]

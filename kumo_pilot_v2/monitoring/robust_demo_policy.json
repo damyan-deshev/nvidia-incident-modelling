@@ -1,0 +1,13 @@
+{
+  "name": "Robust and ordinary adaptive monitoring",
+  "threshold_z": 3.0,
+  "baseline": "Prior 168 hours excluding latest six, available as of T",
+  "robust_scale": "1.4826 * median absolute deviation; only machine epsilon for zero MAD",
+  "score": "maximum of ordinary mean/std z and robust median/MAD z over all observed metrics and reachable services",
+  "traffic": "two-sided",
+  "other_metrics": "upward",
+  "persistence": "immediate",
+  "frozen_before_robust_candidate_selection": true,
+  "reason": "Ordinary standard deviation was inflated by historical spikes for the previous demo; require both guards to be quiet",
+  "monitoring_baseline_is_simulated": true
+}

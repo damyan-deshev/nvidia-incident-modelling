@@ -1,0 +1,934 @@
+{
+  "files": [
+    {
+      "path": "CHRONOS3_TASK_CONTEXT_BG.md",
+      "bytes": 4496,
+      "sha256": "3d307dc63b99ba6f38e0cc0b78419491f048658a36b121ee68ba8202cd0c2342"
+    },
+    {
+      "path": "K_base/acceptance.json",
+      "bytes": 1054,
+      "sha256": "595321c906a8d463384416a8ed16b4237bf75e93fa8fc8bdc46114f24bf86ceb"
+    },
+    {
+      "path": "K_base/active_source/applications.parquet",
+      "bytes": 21905,
+      "sha256": "68438a96064cdc21aa35aac48d02e4fe4e5b9f711dbd8381b788caf25461f2c9"
+    },
+    {
+      "path": "K_base/active_source/changes.parquet",
+      "bytes": 28277,
+      "sha256": "09737d3bbb53d974927b2163cdfe349f7aa4a3c1592895a61bdca39d3414c491"
+    },
+    {
+      "path": "K_base/active_source/customers.parquet",
+      "bytes": 12561,
+      "sha256": "79f5ddf5cf5e4153df6b166572358c7ba82e84bf350f70c16aa279c064b73123"
+    },
+    {
+      "path": "K_base/active_source/infrastructure.parquet",
+      "bytes": 48697,
+      "sha256": "40b0a184933bb24d3ebcf94d7449297a233bb088fcf6f2712903f277bed6be0d"
+    },
+    {
+      "path": "K_base/active_source/metrics.parquet",
+      "bytes": 1602359,
+      "sha256": "06f7188bab3b6c643df4ef85687658e042a44ac46042b712cbc36d50377f12a2"
+    },
+    {
+      "path": "K_base/active_source/routes.parquet",
+      "bytes": 258798,
+      "sha256": "e03650a52122fa6461556243424608a6aeba3d430abf19864bd8df79b8bb509e"
+    },
+    {
+      "path": "K_base/active_source/services.parquet",
+      "bytes": 61548,
+      "sha256": "77def35d2d3a8b45e92cf58cb3633c8020c24723ec8fa3f385c468fa18f1d4d2"
+    },
+    {
+      "path": "K_base/checkpoint_details.json",
+      "bytes": 184,
+      "sha256": "299d801d9e93f65ad8217cbc58682e4d1aec9709f9b6e9827a3f455cebd3b114"
+    },
+    {
+      "path": "K_base/evaluation.json",
+      "bytes": 2427,
+      "sha256": "afe99ed843dcce992106bd07b2072d546aa2b58c0c2959552b6e1fbc9f1a653f"
+    },
+    {
+      "path": "K_base/fit.json",
+      "bytes": 677,
+      "sha256": "f0568f558f759bf159027518afb1e2eed15f735a43e8e88e076683f9e977235c"
+    },
+    {
+      "path": "K_base/model/_provenance.json",
+      "bytes": 8313,
+      "sha256": "5ca8e1a547b12c1e29cba5cfce46215f28c988a0d701af04c980bbce1541e881"
+    },
+    {
+      "path": "K_base/model/holdout-meta.json",
+      "bytes": 20,
+      "sha256": "45a3d34824e1cf9b4ffe34c254cad56359283709ccc5dffd7df782b716e2e36c"
+    },
+    {
+      "path": "K_base/model/holdout.parquet",
+      "bytes": 5609,
+      "sha256": "f13bd16a8ddff77d1425cffb247fbf18eb8ea83a6ec3116a69530e28f0130dfd"
+    },
+    {
+      "path": "K_base/model/manifests/graph.json",
+      "bytes": 1064,
+      "sha256": "51503ccb609a8fae0720d5077e39106ea91709499245291e9683fec5e83657bf"
+    },
+    {
+      "path": "K_base/model/manifests/input.json",
+      "bytes": 39205,
+      "sha256": "7016fea631281dc2388b93ccef21102cab36915f255bc7be201cdc596dabfc7f"
+    },
+    {
+      "path": "K_base/model/manifests/task.json",
+      "bytes": 2851,
+      "sha256": "200ec5dec0615d9db6f9ddf6f88d20f8038a54da343294566cedb65f332d98b9"
+    },
+    {
+      "path": "K_base/model/metrics.json",
+      "bytes": 317,
+      "sha256": "a103e4372140dc487743bfcabbcc4b078969d738d6d82af4dec06d20904e694e"
+    },
+    {
+      "path": "K_base/model/model/checkpoint",
+      "bytes": 1123109,
+      "sha256": "688814e5f30cf5333ed974b01a2ac26564f054fe29b33892a6b26ed6ce694d92"
+    },
+    {
+      "path": "K_base/model/model/config.json",
+      "bytes": 4285,
+      "sha256": "6d44444b7ed9dbd7af755d7abe3d7d2b3743b9d64a37d7cbbb0c1320ed36f7d9"
+    },
+    {
+      "path": "K_base/model/model/encoders.json",
+      "bytes": 32251,
+      "sha256": "7d3455320554935e9fcf2971946eac003f450dd73e2cce0be0cecaf2aabe913d"
+    },
+    {
+      "path": "K_base/model/model/resolved-model-plan.json",
+      "bytes": 3470,
+      "sha256": "f4ab72e89ab00446776cb1ee2763ae4a8f844e8e9dbf742fea78cfed107309a2"
+    },
+    {
+      "path": "K_base/model/model/target-encoder.json",
+      "bytes": 28,
+      "sha256": "fdc12e49ebae8cd9735087491c3dec70b332a8a3c1b5e2633f120cc68cafe092"
+    },
+    {
+      "path": "K_base/model/prediction-schema.json",
+      "bytes": 71,
+      "sha256": "82b841c86c28e5c4949c7623a0b90000b8f25c1409d3bdd0bfc26e066af06b05"
+    },
+    {
+      "path": "K_base/model/publication-manifest.json",
+      "bytes": 2990,
+      "sha256": "97ed0d9749a72bf5612198122b5421c72299c9ea3ec2096eb100d832f7e0cc5c"
+    },
+    {
+      "path": "K_base/model/training-spec.json",
+      "bytes": 13454,
+      "sha256": "34ff0a6a34a47e50f4504d60a85c0a061590627c7059092b68a21835d7394fc7"
+    },
+    {
+      "path": "K_base/native_sample_audit.json",
+      "bytes": 9507,
+      "sha256": "23ba5db44984e16edf57c7e547cf5082ed1016a48403d8aee4cbf08d8f2bd052"
+    },
+    {
+      "path": "K_base/plan.json",
+      "bytes": 3030,
+      "sha256": "5a15f2ca8d3b1c4e77f62ac44a58dc3256e1c4506059cfe701d8478c7c811720"
+    },
+    {
+      "path": "K_base/policy.json",
+      "bytes": 322,
+      "sha256": "701384fccd6d28fa3cff25312478aff9e5ccc0e45ed9c54b39535ec8f71bd7f1"
+    },
+    {
+      "path": "K_base/replay/active_source/applications.parquet",
+      "bytes": 3627,
+      "sha256": "e2136689ae32e0256d48555a5672a4858f16432c2912cfd7c74a3f6b91a79af8"
+    },
+    {
+      "path": "K_base/replay/active_source/changes.parquet",
+      "bytes": 6245,
+      "sha256": "219aa43b2f1827f5535051f4d5e6c6c8e25014c5ba2e2acd807be0c3dddf24f6"
+    },
+    {
+      "path": "K_base/replay/active_source/customers.parquet",
+      "bytes": 5950,
+      "sha256": "be17b0f62e53ab4e238d54550675b89c66123e6535ba1be64de0d09bec249668"
+    },
+    {
+      "path": "K_base/replay/active_source/infrastructure.parquet",
+      "bytes": 6291,
+      "sha256": "1ebbfbd8d701525fc12c4743c17d0b651ce220949f7264f17b45105c25557537"
+    },
+    {
+      "path": "K_base/replay/active_source/metrics.parquet",
+      "bytes": 91822,
+      "sha256": "0469345f105850e7e6badaa91472aa8454789c08ec0542338dfb8e65b8f6d77f"
+    },
+    {
+      "path": "K_base/replay/active_source/routes.parquet",
+      "bytes": 38929,
+      "sha256": "5754d20bcb57f58cc957217fab50b62dc454c965664c1e2cc203202732cf97bb"
+    },
+    {
+      "path": "K_base/replay/active_source/services.parquet",
+      "bytes": 10249,
+      "sha256": "4fbe18e4fdd2c19b847e97ecf1b36f1f1eb32fa2f76ffd512c10667c9a527cd9"
+    },
+    {
+      "path": "K_base/replay/change_inference.json",
+      "bytes": 235,
+      "sha256": "cd9ebcb85eb599bd71f1d9029b337aef4d14ed012bef437e8adec12886494da1"
+    },
+    {
+      "path": "K_base/replay/change_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "1dd7dd7dbb7e7f6534ed3e064a302c01c2ea948012872aa01d5baa9513d00926"
+    },
+    {
+      "path": "K_base/replay/checks.json",
+      "bytes": 292,
+      "sha256": "3454bd542b1bedfe305b0f2c1af6f1a5e2f339dc10cf5a655eb000591af99281"
+    },
+    {
+      "path": "K_base/replay/initial_inference.json",
+      "bytes": 235,
+      "sha256": "807c06019de690423e7c505db4675c120a57712de899322cff5dcfb6b6f61327"
+    },
+    {
+      "path": "K_base/replay/initial_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "199da8185a6bee96b08836f1e5b8b6c139bce22ab4c0b019603ff916d601982b"
+    },
+    {
+      "path": "K_base/replay/native_sample_audit.json",
+      "bytes": 3087,
+      "sha256": "565f217efd0752235068f76432648fdb803e4d0970a124449572a55f018cb5bc"
+    },
+    {
+      "path": "K_base/replay/summary.json",
+      "bytes": 2688,
+      "sha256": "e79223d663ea0115ff171813ec6851c880cc7fa851e77644d88413b128e4bfb9"
+    },
+    {
+      "path": "K_base/replay/supervision/population.parquet",
+      "bytes": 1209,
+      "sha256": "f846a322274dcf9179fcf5900a0901cd430a7092394e2517a7a0cdcff651d97f"
+    },
+    {
+      "path": "K_base/replay/telemetry_1_inference.json",
+      "bytes": 235,
+      "sha256": "4767e006468967add93ed9651beda88ca13df572a4870e6adf5ef5cf75637e8a"
+    },
+    {
+      "path": "K_base/replay/telemetry_1_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "dfe8b8505e9e90fba55ea3c2a5b29542ff819930231ed53ed619ccbb03679eed"
+    },
+    {
+      "path": "K_base/replay/telemetry_2_inference.json",
+      "bytes": 236,
+      "sha256": "58f2c2ca311b205b716fe467aefd99129b4bd6780d47a695afa233438426a60b"
+    },
+    {
+      "path": "K_base/replay/telemetry_2_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "90bc5bd308988351615da37d9c4d099e70555605986224cff3b87cb28c7f3e44"
+    },
+    {
+      "path": "K_base/replay/trace.json",
+      "bytes": 2744,
+      "sha256": "2750a5809cbd5481f63d202270ff20696cc841b6403a14cf0c9525a1d893143b"
+    },
+    {
+      "path": "K_base/supervision/population.parquet",
+      "bytes": 8230,
+      "sha256": "4026b31044a8af655f6388a2af9fcfd5c2b2db948f893bb83030ee154db4d2b1"
+    },
+    {
+      "path": "K_base/supervision/training.parquet",
+      "bytes": 19632,
+      "sha256": "77d47d9ed973d90cbc4be9cbd01bec0fb89de039afa425c98c5d7cf1526a3dd0"
+    },
+    {
+      "path": "K_base/test_inference.json",
+      "bytes": 238,
+      "sha256": "30c4a12d74b52d83758cf543f613db3ce4e274c5d9acecbc0a1bb315f156522a"
+    },
+    {
+      "path": "K_base/test_predictions.parquet",
+      "bytes": 29102,
+      "sha256": "87e89a96af122d947024d978fc09ebae02e6e81defaafbc98e1f6cc20e751dcd"
+    },
+    {
+      "path": "K_base/training_input.json",
+      "bytes": 10293,
+      "sha256": "b38e2b713bfe505d47a32f065212f0fc82229e356a7f62ff69e07fc2949035c3"
+    },
+    {
+      "path": "K_base/validation_inference.json",
+      "bytes": 237,
+      "sha256": "a8d8c1edea5eb17821261ddcca33990a4fe82b13303292f5842f783d4eaecadf"
+    },
+    {
+      "path": "K_base/validation_predictions.parquet",
+      "bytes": 25284,
+      "sha256": "015dd29eb845312c069a7e2e3f8ff687513d5377920736fb9223451c8fa5ffec"
+    },
+    {
+      "path": "K_plus_chronos/acceptance.json",
+      "bytes": 1183,
+      "sha256": "4d6f8abf150f7c22ae8d3481c2846c22023d3a08708764b69ac204edc94180d7"
+    },
+    {
+      "path": "K_plus_chronos/active_source/applications.parquet",
+      "bytes": 21905,
+      "sha256": "68438a96064cdc21aa35aac48d02e4fe4e5b9f711dbd8381b788caf25461f2c9"
+    },
+    {
+      "path": "K_plus_chronos/active_source/changes.parquet",
+      "bytes": 28277,
+      "sha256": "09737d3bbb53d974927b2163cdfe349f7aa4a3c1592895a61bdca39d3414c491"
+    },
+    {
+      "path": "K_plus_chronos/active_source/customers.parquet",
+      "bytes": 12561,
+      "sha256": "79f5ddf5cf5e4153df6b166572358c7ba82e84bf350f70c16aa279c064b73123"
+    },
+    {
+      "path": "K_plus_chronos/active_source/forecasts.parquet",
+      "bytes": 1074335,
+      "sha256": "ed54a02f22c3aec311dd42bb8324fdb24eec839166b490be685cbced1980f5f3"
+    },
+    {
+      "path": "K_plus_chronos/active_source/infrastructure.parquet",
+      "bytes": 48697,
+      "sha256": "40b0a184933bb24d3ebcf94d7449297a233bb088fcf6f2712903f277bed6be0d"
+    },
+    {
+      "path": "K_plus_chronos/active_source/metrics.parquet",
+      "bytes": 1602359,
+      "sha256": "06f7188bab3b6c643df4ef85687658e042a44ac46042b712cbc36d50377f12a2"
+    },
+    {
+      "path": "K_plus_chronos/active_source/routes.parquet",
+      "bytes": 258798,
+      "sha256": "e03650a52122fa6461556243424608a6aeba3d430abf19864bd8df79b8bb509e"
+    },
+    {
+      "path": "K_plus_chronos/active_source/services.parquet",
+      "bytes": 61548,
+      "sha256": "77def35d2d3a8b45e92cf58cb3633c8020c24723ec8fa3f385c468fa18f1d4d2"
+    },
+    {
+      "path": "K_plus_chronos/checkpoint_details.json",
+      "bytes": 184,
+      "sha256": "7a2a80472c82b68248e1e5b2c8f5f9d0325fc38e4c798085ace589a05184398c"
+    },
+    {
+      "path": "K_plus_chronos/evaluation.json",
+      "bytes": 2524,
+      "sha256": "084d70eff73880437844ecb73c23335ee10d6c7afc3f5f6b631333eba06a7565"
+    },
+    {
+      "path": "K_plus_chronos/fit.json",
+      "bytes": 688,
+      "sha256": "f00ba8fdcabb05e599f5466bf0d9b0b3de5c8ce8ca026104bd0447a534066f9e"
+    },
+    {
+      "path": "K_plus_chronos/model/_provenance.json",
+      "bytes": 8701,
+      "sha256": "4b6aaa014b24909d886b2659d55e218f69fde795977519b10822bcda4558f5fc"
+    },
+    {
+      "path": "K_plus_chronos/model/holdout-meta.json",
+      "bytes": 20,
+      "sha256": "45a3d34824e1cf9b4ffe34c254cad56359283709ccc5dffd7df782b716e2e36c"
+    },
+    {
+      "path": "K_plus_chronos/model/holdout.parquet",
+      "bytes": 5618,
+      "sha256": "6b520ffc30cfc01ee905e4dd3de09339001932e3cb9e0ca799e820b6bae2e982"
+    },
+    {
+      "path": "K_plus_chronos/model/manifests/graph.json",
+      "bytes": 1180,
+      "sha256": "04f67cef26a38c5cd885a8e5f67bd5ce675d5aa455cab32c9c84d9ddfd80f3c3"
+    },
+    {
+      "path": "K_plus_chronos/model/manifests/input.json",
+      "bytes": 57740,
+      "sha256": "a37f2c73a1fcdf21e579a8549094b55d5eba09cb9dab8306a73b7530185ba9ad"
+    },
+    {
+      "path": "K_plus_chronos/model/manifests/task.json",
+      "bytes": 2883,
+      "sha256": "264b721d52a4dc4baecf6404dd02619982fbc473130997e4f1ac43683213050d"
+    },
+    {
+      "path": "K_plus_chronos/model/metrics.json",
+      "bytes": 321,
+      "sha256": "34c35a6b1032fa06cda410e253a2aa3e47edbecd71bf9f52037fa195ec4257c7"
+    },
+    {
+      "path": "K_plus_chronos/model/model/checkpoint",
+      "bytes": 1259881,
+      "sha256": "16f0871ce38ddce74468dda915435470c4ab842dff67dbcc18e6c49e2b56e810"
+    },
+    {
+      "path": "K_plus_chronos/model/model/config.json",
+      "bytes": 4498,
+      "sha256": "a928d14d903e4af8c7e91ce72bd2a879c41288bcb9d5de51b6cc8b79ded9ea27"
+    },
+    {
+      "path": "K_plus_chronos/model/model/encoders.json",
+      "bytes": 48113,
+      "sha256": "7a7b20f21fe62a2387d415d73c65ffc2d54da20f4bbd401f5c40518eea66670c"
+    },
+    {
+      "path": "K_plus_chronos/model/model/resolved-model-plan.json",
+      "bytes": 3470,
+      "sha256": "f4ab72e89ab00446776cb1ee2763ae4a8f844e8e9dbf742fea78cfed107309a2"
+    },
+    {
+      "path": "K_plus_chronos/model/model/target-encoder.json",
+      "bytes": 28,
+      "sha256": "fdc12e49ebae8cd9735087491c3dec70b332a8a3c1b5e2633f120cc68cafe092"
+    },
+    {
+      "path": "K_plus_chronos/model/prediction-schema.json",
+      "bytes": 71,
+      "sha256": "82b841c86c28e5c4949c7623a0b90000b8f25c1409d3bdd0bfc26e066af06b05"
+    },
+    {
+      "path": "K_plus_chronos/model/publication-manifest.json",
+      "bytes": 2990,
+      "sha256": "481415200337f0ea330dde209dabf9abe26f6c5ace5ac656c9cc1981348267b7"
+    },
+    {
+      "path": "K_plus_chronos/model/training-spec.json",
+      "bytes": 16643,
+      "sha256": "4da002aa9620b5a0aad1a9c922d0b902dcd85101bb11fff8e550c51bac2a3cea"
+    },
+    {
+      "path": "K_plus_chronos/native_sample_audit.json",
+      "bytes": 10901,
+      "sha256": "7ee94418705deb91dcdfcd0c00a78b3160c4b0495d12bf8699c4cc9c7f384577"
+    },
+    {
+      "path": "K_plus_chronos/plan.json",
+      "bytes": 3030,
+      "sha256": "5a15f2ca8d3b1c4e77f62ac44a58dc3256e1c4506059cfe701d8478c7c811720"
+    },
+    {
+      "path": "K_plus_chronos/policy.json",
+      "bytes": 323,
+      "sha256": "d1cf0bfa19add021a8caa6ec968fd9d952699b243980f8ca6bcb205dd490c903"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/applications.parquet",
+      "bytes": 3627,
+      "sha256": "e2136689ae32e0256d48555a5672a4858f16432c2912cfd7c74a3f6b91a79af8"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/changes.parquet",
+      "bytes": 6245,
+      "sha256": "219aa43b2f1827f5535051f4d5e6c6c8e25014c5ba2e2acd807be0c3dddf24f6"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/customers.parquet",
+      "bytes": 5950,
+      "sha256": "be17b0f62e53ab4e238d54550675b89c66123e6535ba1be64de0d09bec249668"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/forecasts.parquet",
+      "bytes": 70851,
+      "sha256": "19546684c5ea1ba691b364a92098aca89d5d7c569816b98be03ee54194fbf4e0"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/infrastructure.parquet",
+      "bytes": 6291,
+      "sha256": "1ebbfbd8d701525fc12c4743c17d0b651ce220949f7264f17b45105c25557537"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/metrics.parquet",
+      "bytes": 91822,
+      "sha256": "0469345f105850e7e6badaa91472aa8454789c08ec0542338dfb8e65b8f6d77f"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/routes.parquet",
+      "bytes": 38929,
+      "sha256": "5754d20bcb57f58cc957217fab50b62dc454c965664c1e2cc203202732cf97bb"
+    },
+    {
+      "path": "K_plus_chronos/replay/active_source/services.parquet",
+      "bytes": 10249,
+      "sha256": "4fbe18e4fdd2c19b847e97ecf1b36f1f1eb32fa2f76ffd512c10667c9a527cd9"
+    },
+    {
+      "path": "K_plus_chronos/replay/change_inference.json",
+      "bytes": 235,
+      "sha256": "e8a3c19c863969f761a7f62ef436e712d29ea028abe5f12cf295ca507bbe328f"
+    },
+    {
+      "path": "K_plus_chronos/replay/change_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "c4ff155e222caf678507b856512d990fd5c492b2b71b86c90ca68cd67b7e60e0"
+    },
+    {
+      "path": "K_plus_chronos/replay/checks.json",
+      "bytes": 292,
+      "sha256": "3454bd542b1bedfe305b0f2c1af6f1a5e2f339dc10cf5a655eb000591af99281"
+    },
+    {
+      "path": "K_plus_chronos/replay/initial_inference.json",
+      "bytes": 235,
+      "sha256": "70e8da501e9ef24763ffc4ec5f723f44737d5d8dc9dbaa88a5e58d988f3bc8df"
+    },
+    {
+      "path": "K_plus_chronos/replay/initial_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "4389a83b599ee165c6c3a5aa278ff5325d65e53d08ecd65537b371d079b375c6"
+    },
+    {
+      "path": "K_plus_chronos/replay/native_sample_audit.json",
+      "bytes": 3535,
+      "sha256": "c1a6db8f2c83cc9f16b389c42a0426217c637a381de64baccbe132c7f95e42b2"
+    },
+    {
+      "path": "K_plus_chronos/replay/summary.json",
+      "bytes": 2689,
+      "sha256": "4e81b79ce65c9e398057078f02e5bd5f36f2fbe01612e7fe9002538fea6098bd"
+    },
+    {
+      "path": "K_plus_chronos/replay/supervision/population.parquet",
+      "bytes": 1209,
+      "sha256": "f846a322274dcf9179fcf5900a0901cd430a7092394e2517a7a0cdcff651d97f"
+    },
+    {
+      "path": "K_plus_chronos/replay/telemetry_1_inference.json",
+      "bytes": 236,
+      "sha256": "21894a288d8a420f6b4901bb6bda5e0a426db1ba8dbe1c72bf9c0fc5b1e0c264"
+    },
+    {
+      "path": "K_plus_chronos/replay/telemetry_1_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "3bc3a05a323db4a665b6635425153a84031795becfa13c81a365128b61f75f00"
+    },
+    {
+      "path": "K_plus_chronos/replay/telemetry_2_inference.json",
+      "bytes": 235,
+      "sha256": "b1be7d497bb4b787fb0b462c3027fb703c8bc5dc2617b294ab2a1515689a3abd"
+    },
+    {
+      "path": "K_plus_chronos/replay/telemetry_2_predictions.parquet",
+      "bytes": 7589,
+      "sha256": "9e936c296a7048378b44e905c9581e9bb3c15677bf23d93d9981d0293fb6fb7e"
+    },
+    {
+      "path": "K_plus_chronos/replay/trace.json",
+      "bytes": 3688,
+      "sha256": "1087325173a713623c5caeacd9e11ece3266d9245c980d376f8721acd1b61281"
+    },
+    {
+      "path": "K_plus_chronos/supervision/population.parquet",
+      "bytes": 8230,
+      "sha256": "4026b31044a8af655f6388a2af9fcfd5c2b2db948f893bb83030ee154db4d2b1"
+    },
+    {
+      "path": "K_plus_chronos/supervision/training.parquet",
+      "bytes": 19632,
+      "sha256": "77d47d9ed973d90cbc4be9cbd01bec0fb89de039afa425c98c5d7cf1526a3dd0"
+    },
+    {
+      "path": "K_plus_chronos/test_inference.json",
+      "bytes": 238,
+      "sha256": "e2f45c10eaba0eec935121f0d987d62006bed8ce2adad7348723793e02f9c941"
+    },
+    {
+      "path": "K_plus_chronos/test_predictions.parquet",
+      "bytes": 29018,
+      "sha256": "421add42a66fcd2773fb09e258a7a25fa02917804deecd159d15f608ee425cb3"
+    },
+    {
+      "path": "K_plus_chronos/training_input.json",
+      "bytes": 10317,
+      "sha256": "cbda2b5d5f3eaff1d3fdf9b7c58026d1fd5f4e58719bd3292fc2ca26ff20fa72"
+    },
+    {
+      "path": "K_plus_chronos/validation_inference.json",
+      "bytes": 237,
+      "sha256": "050c5fbf9c7a63cd86ac91b1eb65bce28d05f7f54edf463b3cc95405aa5d908c"
+    },
+    {
+      "path": "K_plus_chronos/validation_predictions.parquet",
+      "bytes": 25188,
+      "sha256": "522e4f38ba3f12eb1e82faab26a0185b60c242963b4dbbbde90c3389a84b52d1"
+    },
+    {
+      "path": "README_BG.md",
+      "bytes": 11407,
+      "sha256": "a6c23098ffbdfcfcb353b1ba8b8348c314309b5d1a03c2c407dd21246934ab59"
+    },
+    {
+      "path": "REPORT_BG.md",
+      "bytes": 8469,
+      "sha256": "253629a9616703334b5de9ee7cc4e4fa0147cddf015cd1be3753948ca630b018"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 5384,
+      "sha256": "f84eb16a6d5eeb36a86ee9218bf8a026220e8319462aef0d09bd279d940fcd76"
+    },
+    {
+      "path": "acceptance.json",
+      "bytes": 1054,
+      "sha256": "595321c906a8d463384416a8ed16b4237bf75e93fa8fc8bdc46114f24bf86ceb"
+    },
+    {
+      "path": "chronos/CACHE_MANIFEST.json",
+      "bytes": 92660,
+      "sha256": "bb5e808b9edd702e63438692060d86adcb7f81da664470ebc977da7015f035e6"
+    },
+    {
+      "path": "chronos/evaluation.json",
+      "bytes": 15550,
+      "sha256": "ae889dfd0ce0fbbffadaca7a78352e230bfc561e1925c2323f15271c321d885a"
+    },
+    {
+      "path": "chronos/forecast_metrics.csv",
+      "bytes": 6381,
+      "sha256": "1bc392e8515b9b7bdc112022b6e7b6a2c912e3c0432a8bcf1e448aa157e3cdb0"
+    },
+    {
+      "path": "chronos/forecast_metrics_by_origin.parquet",
+      "bytes": 64424,
+      "sha256": "2513af1d3d295be7753856285e736d9bb4bf27476d54443eda7bdc7eedd4ece3"
+    },
+    {
+      "path": "chronos/model/README.md",
+      "bytes": 8271,
+      "sha256": "b086a016a266825e61a1b05e245dc25a0194edee22099e7d16471d5366d720a7"
+    },
+    {
+      "path": "chronos/model/config.json",
+      "bytes": 2223,
+      "sha256": "1ddbfda3e4cdd21e7c00868d15e23a2d4ae7ec2c6afef832cd487518b246322b"
+    },
+    {
+      "path": "chronos/model/model.safetensors",
+      "bytes": 946782092,
+      "sha256": "ff8ec0605f8fa6114fa8b9a379a016babb547c7dada91c007ac9bea7643a8ccc"
+    },
+    {
+      "path": "chronos/model-card.md",
+      "bytes": 8271,
+      "sha256": "b086a016a266825e61a1b05e245dc25a0194edee22099e7d16471d5366d720a7"
+    },
+    {
+      "path": "chronos/model-info.json",
+      "bytes": 1611,
+      "sha256": "9e070ab482e0775ffa76601b5eb63b8f3bef65bd8e19d1f4397f2ed42ddcef50"
+    },
+    {
+      "path": "chronos/numerical_device_check.json",
+      "bytes": 392,
+      "sha256": "5a5b7e6bb0a12aa43dbb00c9edb31d2f80d46bea1ca6314bbb5fedee0116da6f"
+    },
+    {
+      "path": "chronos/observations.parquet",
+      "bytes": 4527580,
+      "sha256": "a223e5e43f6ad631174802614bb0cd0d095e18d93c0f0bbb61062f1ad91206d2"
+    },
+    {
+      "path": "chronos/progress.json",
+      "bytes": 11867,
+      "sha256": "3da4b3483f0ef60f63262aec803dbb8d2340b63818b9fe09c6f481ead22a5b9d"
+    },
+    {
+      "path": "chronos/pypi.json",
+      "bytes": 65730,
+      "sha256": "798671d1909d39b07e7c0f16b5f5ad33013f95a627afcdc158db4511dbe82aef"
+    },
+    {
+      "path": "chronos/replay_forecast_views.json",
+      "bytes": 678,
+      "sha256": "d69d81ecb844634ed73d8b0d5f15cfbf4a125af3fd037605ada6cc418d40a85b"
+    },
+    {
+      "path": "chronos/replay_forecasts.py",
+      "bytes": 704,
+      "sha256": "2382be649bebd70cbd3af71463c148e7ed195c9c2d2f5011fbbbf091ec5d7cd2"
+    },
+    {
+      "path": "chronos/runtime.json",
+      "bytes": 168,
+      "sha256": "68b52639e1c578c1c95d34f01cb96e16630bb8f194a7062305a737c57166c6a6"
+    },
+    {
+      "path": "chronos/settings.json",
+      "bytes": 574,
+      "sha256": "3cd40dcb8b96f4ec33770d5235a3d9247b01376b6cde563f8918bc68a6988d2a"
+    },
+    {
+      "path": "compare.py",
+      "bytes": 4836,
+      "sha256": "fee1cb08d375962af741c349f39950746fd60dd7dde839a691586fdd43be20e8"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 315,
+      "sha256": "7d00ef545d692f69e0c3d17b093898b3b4cbfcc5568790a980f5b98448dc58ec"
+    },
+    {
+      "path": "data.py",
+      "bytes": 9101,
+      "sha256": "d54011ec3a150807db463267d9125cc640a7ac492befd64c09025bd58c90094a"
+    },
+    {
+      "path": "design.json",
+      "bytes": 3273,
+      "sha256": "3340bc239a0ca8dc6763c7d446461ecb61d8f256ab3da934228df110caa9fe27"
+    },
+    {
+      "path": "forecast.py",
+      "bytes": 10001,
+      "sha256": "604057dd914b4ac4e6cd8c2f3197fc3aa2a530bfdf1a19ffc46d609cec78c3bf"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4265,
+      "sha256": "7c43e6e8779d3c0a4252004bf4a4bc1a9ac41cf4aa2327625ceede27a29b348f"
+    },
+    {
+      "path": "operational_timing_audit.json",
+      "bytes": 1257,
+      "sha256": "f1a06f93fdcdc9207d43ead02ae8206100a901169a917adc9fbe50de3627e686"
+    },
+    {
+      "path": "paired_comparison.json",
+      "bytes": 5198,
+      "sha256": "b8c0df295e81cd845384d4dd55b0f963b32b7876f4b9dd010aff6dcdb335150b"
+    },
+    {
+      "path": "prepared/anchors.parquet",
+      "bytes": 42517,
+      "sha256": "9969dbb016d1cb3a3e2f0dab8606775846e19fffe19979cef55cb174ba267889"
+    },
+    {
+      "path": "prepared/cohort.json",
+      "bytes": 14826,
+      "sha256": "61ba487c9ada857f33879357abb50b78d0c04e9b7d265b73949987cf81a484df"
+    },
+    {
+      "path": "prepared/signature.txt",
+      "bytes": 64,
+      "sha256": "6ebe3a4d2818d876a8aae7fe0e102eb6792dc7e0bd450114e321ff9b40ee93fd"
+    },
+    {
+      "path": "prepared/telemetry.parquet",
+      "bytes": 18169278,
+      "sha256": "bdc014b636c3b55b1a9b632b8863f5024c8ad0d9ecd7f828081cd383276f9400"
+    },
+    {
+      "path": "prepared/test/applications.parquet",
+      "bytes": 21905,
+      "sha256": "68438a96064cdc21aa35aac48d02e4fe4e5b9f711dbd8381b788caf25461f2c9"
+    },
+    {
+      "path": "prepared/test/changes.parquet",
+      "bytes": 28277,
+      "sha256": "09737d3bbb53d974927b2163cdfe349f7aa4a3c1592895a61bdca39d3414c491"
+    },
+    {
+      "path": "prepared/test/customers.parquet",
+      "bytes": 12561,
+      "sha256": "79f5ddf5cf5e4153df6b166572358c7ba82e84bf350f70c16aa279c064b73123"
+    },
+    {
+      "path": "prepared/test/infrastructure.parquet",
+      "bytes": 48697,
+      "sha256": "40b0a184933bb24d3ebcf94d7449297a233bb088fcf6f2712903f277bed6be0d"
+    },
+    {
+      "path": "prepared/test/metrics.parquet",
+      "bytes": 1602359,
+      "sha256": "06f7188bab3b6c643df4ef85687658e042a44ac46042b712cbc36d50377f12a2"
+    },
+    {
+      "path": "prepared/test/routes.parquet",
+      "bytes": 258798,
+      "sha256": "e03650a52122fa6461556243424608a6aeba3d430abf19864bd8df79b8bb509e"
+    },
+    {
+      "path": "prepared/test/services.parquet",
+      "bytes": 61548,
+      "sha256": "77def35d2d3a8b45e92cf58cb3633c8020c24723ec8fa3f385c468fa18f1d4d2"
+    },
+    {
+      "path": "prepared/test_audit.json",
+      "bytes": 4278,
+      "sha256": "cfd848c52f2b4e8d53492b55dbb48ee3e8475c697d0ba89e635e052fbff0b578"
+    },
+    {
+      "path": "prepared/train/applications.parquet",
+      "bytes": 50048,
+      "sha256": "24160fd04c446687a0f92564374a69a5f2e71e4210dc826463757e1ec1907ea2"
+    },
+    {
+      "path": "prepared/train/changes.parquet",
+      "bytes": 53635,
+      "sha256": "014e2245326e34b3a4f6a80c34aea6b950a1e80cf1ddd022545517e039ab3c91"
+    },
+    {
+      "path": "prepared/train/customers.parquet",
+      "bytes": 22126,
+      "sha256": "84dbcbf20fdcd067dbf1bd96d3aa056d7535b08a88fd86495441d9865e2e45bd"
+    },
+    {
+      "path": "prepared/train/infrastructure.parquet",
+      "bytes": 114228,
+      "sha256": "89391999c85ef6e19bbb495ea0d6fc78a580b447d9ffafa0a7c1329d6d690d5a"
+    },
+    {
+      "path": "prepared/train/metrics.parquet",
+      "bytes": 3802774,
+      "sha256": "879c6811f4d4cffad8bba45f9ace3f5e7ce0ff3e165f8d187b9a28f48a5ec266"
+    },
+    {
+      "path": "prepared/train/routes.parquet",
+      "bytes": 611451,
+      "sha256": "1f120b6c3dbf98c781035cd3ed8cb11b7b62a1275b86f330beb32693bc741f2c"
+    },
+    {
+      "path": "prepared/train/services.parquet",
+      "bytes": 141401,
+      "sha256": "ea5264ebb649a33bd4376e5a4109ef7bcf77e50ceb8ddc8598131d080ae8adf4"
+    },
+    {
+      "path": "prepared/train_audit.json",
+      "bytes": 10041,
+      "sha256": "89bee7ec14526c727834e7a1f5b4e2a0e2afdfadaed09a1d75fbf672de586499"
+    },
+    {
+      "path": "prepared/validation/applications.parquet",
+      "bytes": 18687,
+      "sha256": "3f2122c689d8cf70ea0ea6c06ad3120b3d07f32f23516ce6fc118adac17b7867"
+    },
+    {
+      "path": "prepared/validation/changes.parquet",
+      "bytes": 21651,
+      "sha256": "48351dbf02f551183f67bae4cfbd65bb0e5f90b725e877b4dab9191a158255a3"
+    },
+    {
+      "path": "prepared/validation/customers.parquet",
+      "bytes": 11432,
+      "sha256": "4fbc142b27d5240b007d10d68d337885de72e332877b853d850f9868188a9362"
+    },
+    {
+      "path": "prepared/validation/infrastructure.parquet",
+      "bytes": 41621,
+      "sha256": "cbe4e0d6c31d0a875fc91fe9165ee95f79e0b759c59d059b4af13dd06202567e"
+    },
+    {
+      "path": "prepared/validation/metrics.parquet",
+      "bytes": 1326776,
+      "sha256": "f3cb5d6c9dd33cced5b5b369f3be85ffd0356b4aee1fe751e9c53fdcbfe969d2"
+    },
+    {
+      "path": "prepared/validation/routes.parquet",
+      "bytes": 226441,
+      "sha256": "c948344b6dd015af405515e5f4c43815fdbc123d7691c2d05af893eebcf7cc09"
+    },
+    {
+      "path": "prepared/validation/services.parquet",
+      "bytes": 52534,
+      "sha256": "e48a69251900a638a9dd0ca3beb13badbb23ce767b2ccf78af3c7d150296d294"
+    },
+    {
+      "path": "prepared/validation_audit.json",
+      "bytes": 3607,
+      "sha256": "5f6363197bab59a5eb8bec63373fc4b5e1a50f5fef030be8a23554069cf685a4"
+    },
+    {
+      "path": "receipts.py",
+      "bytes": 652,
+      "sha256": "465c10763e3d255693479b9ba46f509d9fdb481dfc0003499c1f4e248728a1a0"
+    },
+    {
+      "path": "replay.py",
+      "bytes": 6648,
+      "sha256": "dccd76556f8beb952067fd630954636bcda8a10c2b31b7854ef75ef9c56c7177"
+    },
+    {
+      "path": "replay_case.json",
+      "bytes": 1735,
+      "sha256": "e6f867a294717cfd43f4db361eb36f14979f9f55cfa3c89c4d3a401f01302125"
+    },
+    {
+      "path": "report.py",
+      "bytes": 11587,
+      "sha256": "f9083a5e78442f18b27119b8e4ce5042f514f191ad157ffc188064605c698f3e"
+    },
+    {
+      "path": "requirements-kumo-lock.txt",
+      "bytes": 1308,
+      "sha256": "fc201d542d199b277aeb76f5adc88957550e941baef56bb8b97e4cee014e8ce8"
+    },
+    {
+      "path": "requirements-mac-lock.txt",
+      "bytes": 1723,
+      "sha256": "56d155ac3de55a048ed3bdd4ae90cdd73077793cb54c8b16c467652e220efcf7"
+    },
+    {
+      "path": "requirements-strix-lock.txt",
+      "bytes": 3102,
+      "sha256": "adf164b8f6102137899f293567ee8e5754fa1b46c117ce4289248b4285ce0732"
+    },
+    {
+      "path": "run_all.sh",
+      "bytes": 907,
+      "sha256": "8d48ff9211ce372db363b171fc8108079a26018772615b4bfb611817aade7dbb"
+    },
+    {
+      "path": "run_kumo.py",
+      "bytes": 10244,
+      "sha256": "5848aa89ae9335d7a41a48f7ab873ef22b13909cfd0c5a6fa5c52d5eb61bd2be"
+    },
+    {
+      "path": "runtime_manifest.json",
+      "bytes": 1301,
+      "sha256": "94155218b5b6b4d3890ff3984268949c574277f2f3562d21983ebfa9438f1102"
+    },
+    {
+      "path": "runtime_smoke.py",
+      "bytes": 11372,
+      "sha256": "50a5dde506e9d8b56ca12476fed2403adb5657a758d5f261d9c93a5bca082aca"
+    },
+    {
+      "path": "serve.py",
+      "bytes": 2450,
+      "sha256": "5b75ea9265637f7636d732bf6f2a93dcd4b7d262a4f0b06ad649f6aa672b14aa"
+    },
+    {
+      "path": "timing_audit.py",
+      "bytes": 2881,
+      "sha256": "3370c6ba72f7490f368fb14d6702c9941e80a0bf5e769d6db95acd51946f47b7"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 4477,
+      "sha256": "83117eb6398e53ab21ebef499d5edd9f1d85eb25e3554134b3ea9898e4177071"
+    }
+  ]
+}

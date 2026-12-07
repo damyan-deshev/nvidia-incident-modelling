@@ -1,0 +1,72 @@
+{
+  "version": "relational-v1",
+  "cohort_n": 64,
+  "cohort_hash_salt": ":kumo-relational-v1:20261204",
+  "selection": "64 smallest SHA256(company_id + salt), independent of outcomes",
+  "K_base": "A",
+  "K_plus_chronos": "A plus Chronos-3 forecasts only",
+  "target": "new observed customer impact onset in (T,T+24h]",
+  "population": "all calendar anchors; no retrospective ongoing eligibility filter",
+  "train_validation_maturity_hours": 96,
+  "train_cutoff_day": 54,
+  "validation_cutoff_day": 72,
+  "test_end_day": 90,
+  "lookback_hours": 6,
+  "changes_lookback_hours": 24,
+  "forecast_context_hours": 168,
+  "forecast_steps": 24,
+  "forecast_quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "graph": "anchor-specific customers, routes, applications, services, infrastructure, hourly metrics, change receipts; route FK projection preserves app/service/infra links and direct vs upstream role",
+  "topology": "as-known active histories at each T; direct services plus one upstream hop",
+  "training_statistics": "training partition graph only; external validation and test snapshots built after fit; prediction must use stored training transforms",
+  "internal_checkpoint_validation": "last 7 available training days: last day engine-required internal test, prior 6 days checkpoint validation; both remain within outer training cutoff",
+  "epochs": 8,
+  "max_steps_per_epoch": 32,
+  "batch_size": 64,
+  "neighbor_sampling": [
+    32,
+    8,
+    8
+  ],
+  "channels": 32,
+  "seeds": [
+    20261204
+  ],
+  "threshold": "validation calibrated scores 99th quantile with higher interpolation; unrounded >= threshold",
+  "alert_budget": "top ceil(0.01 * daily customers); ties by row_id SHA256",
+  "calibration": "positive-slope logistic recalibration of validation raw log odds, identity if invalid",
+  "chronos_benchmarks": [
+    "last available value",
+    "seasonal lag 24h"
+  ],
+  "chronos_postprocessing": "clip error_rate to [0,1], CPU/memory [0,100], requests/latency >=0; report invalid raw forecast fraction",
+  "chronos_backtest_availability": "historical as-of inputs, simulated immediate availability at T; actual generated_at and duration recorded; fixed-T replay measures elapsed processing",
+  "replay": "fixed T receipt release; case chosen by hash of public executed change with two subsequent available telemetry receipts; no outcome or score selection",
+  "chronos_runtime": "ROCm on Strix, model-native float16; CPU float32 numerical reference; GPU FP32 was slower; recorded device comparison",
+  "chronos_cross_learning": false,
+  "augmented_feature_allowlist": [
+    "fc_request_count_max_q10",
+    "fc_request_count_max_q50",
+    "fc_request_count_max_q90",
+    "fc_error_rate_max_q10",
+    "fc_error_rate_max_q50",
+    "fc_error_rate_max_q90",
+    "fc_latency_p95_ms_max_q10",
+    "fc_latency_p95_ms_max_q50",
+    "fc_latency_p95_ms_max_q90",
+    "fc_cpu_percent_max_q10",
+    "fc_cpu_percent_max_q50",
+    "fc_cpu_percent_max_q90",
+    "fc_memory_percent_max_q10",
+    "fc_memory_percent_max_q50",
+    "fc_memory_percent_max_q90",
+    "fc_request_count_sum_q10",
+    "fc_request_count_sum_q50",
+    "fc_request_count_sum_q90"
+  ],
+  "forecast_context_coverage": "QA metadata only, excluded from predictive features to isolate forecast contribution"
+}

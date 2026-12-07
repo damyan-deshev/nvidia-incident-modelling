@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "checks": {
+    "rising_K_base_receipts_clocks_policy": true,
+    "rising_K_base_all_monitoring_quiet": true,
+    "rising_K_plus_chronos_receipts_clocks_policy": true,
+    "rising_K_plus_chronos_all_monitoring_quiet": true,
+    "benign_K_base_receipts_clocks_policy": true,
+    "benign_K_base_all_monitoring_quiet": true,
+    "benign_K_plus_chronos_receipts_clocks_policy": true,
+    "benign_K_plus_chronos_all_monitoring_quiet": true,
+    "negative_traffic_anomaly_detected": true,
+    "below_threshold_quiet": true,
+    "robust_guard_catches_inflated_std": true,
+    "unavailable_telemetry_invariant": true,
+    "future_event_time_invariant": true
+  },
+  "details": {
+    "rising_K_base": {
+      "stages": 16,
+      "monitoring_max": 2.7766567762945225,
+      "monitor_revision_max_difference": 0.0
+    },
+    "rising_K_plus_chronos": {
+      "stages": 16,
+      "monitoring_max": 2.7766567762945225,
+      "monitor_revision_max_difference": 0.0
+    },
+    "benign_K_base": {
+      "stages": 16,
+      "monitoring_max": 1.4021426750702748,
+      "monitor_revision_max_difference": 0.0
+    },
+    "benign_K_plus_chronos": {
+      "stages": 16,
+      "monitoring_max": 1.4021426750702748,
+      "monitor_revision_max_difference": 0.0
+    }
+  }
+}

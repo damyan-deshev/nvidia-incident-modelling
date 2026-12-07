@@ -1,0 +1,167 @@
+{
+  "handoff_date": "2026-12-05",
+  "handoff_revision": 3,
+  "timezone": "Europe/Sofia",
+  "project_root": "incident_synth",
+  "active_workstream": {
+    "engine": "NVIDIA Kumo Engine",
+    "objective": "Run a genuine temporal relational customer-impact prediction experiment with actual Kumo fit/predict, followed by receipt replay using frozen Kumo weights.",
+    "prediction_target": "New observed customer impact with onset in (T, T+24h].",
+    "status": "Kumo preparation only has executed; no Kumo fit/predict or relational training has executed.",
+    "one_table_adapter_role": "Runtime diagnostic only; not the final relational experiment.",
+    "scope_precedence": "This revision supersedes the earlier two-track roadmap and historical optional-Kumo or HGB-rebuild directions.",
+    "on_blocker": "Record exact Kumo command, failure, runtime and recovery point; do not substitute further HGB development.",
+    "success_criterion": "Reproducible, time-safe Kumo experiment and honest evaluation; no required score increase, alert, or superiority over the frozen reference.",
+    "first_deliverable": "Actual Kumo training/evaluation/replay on the existing synthetic relational dataset (mock baseline); never a new HGB or manually scored demo.",
+    "initial_data": "Existing synthetic history; do not wait for new trace generation or enterprise captures.",
+    "next_experiment": "Kumo-only A/B/C0/C/D comparisons defined in capture_contract; no baseline HGB development."
+  },
+  "archive_resolution": "Locate these files or equivalent extracted trees on the user machine; no cloud scratch path is a required local path.",
+  "minimum_kumo_runtime_smoke": [
+    "kumo-engine-main.zip",
+    "incident_lab_workbench.zip"
+  ],
+  "minimum_full_kumo_relational_experiment": [
+    "kumo-engine-main.zip",
+    "incident_lab_workbench.zip",
+    "incident_lab_01_normalized.zip"
+  ],
+  "core_dataset_merge_order": [
+    "incident_lab_workbench.zip",
+    "incident_lab_01_normalized.zip",
+    "incident_lab_02_dynatrace.zip",
+    "incident_lab_03_dynatrace.zip",
+    "incident_lab_04_splunk_exports.zip"
+  ],
+  "optional_frozen_reference": {
+    "archive": "incident_live_demo_v1.zip",
+    "role": "Read-only provenance, existing compatible comparison results, and selectively reusable receipts/parsers; not merged or run by default.",
+    "preserve_original": true
+  },
+  "frozen_reference_model": {
+    "kind": "HistGradientBoostingClassifier + logistic recalibration",
+    "forest_file": "live_demo/model/forest-1a602edff64b6ed8.json",
+    "sha256": "1a602edff64b6ed89241f8b8c137c8afc37c23ee54f6bed83910d72e96272ebd",
+    "status": "frozen; historical reference only; no further training, feature development, tuning or UI work"
+  },
+  "archives": [
+    {
+      "filename": "kumo-engine-main.zip",
+      "bytes": 51868548,
+      "sha256": "1e854883643f46905d1604837388825e71b4652b5fa55824b1cbf26091f822a9",
+      "git_archive_comment": "3f8dcf3765c8d5b399d6609d5da1eb05cdb785f4",
+      "version": "1.0.0.dev0",
+      "contents": "Original user-provided Kumo source; extract separately, not part of incident_synth archive tree."
+    },
+    {
+      "filename": "incident_lab_workbench.zip",
+      "bytes": 4136995,
+      "sha256": "c7e3acf6ef876393bab18be58c3f6e7fd383854ded4e8749788702263fe1e1a1",
+      "files": 237,
+      "contents": "Generator, configs, docs, SQL, validation, baseline and Kumo preparation adapters, plus complete small smoke dataset"
+    },
+    {
+      "filename": "incident_lab_01_normalized.zip",
+      "bytes": 456338484,
+      "sha256": "6939af32c0b8d60533f4bf41fbfdd10746d62bbdd70871a238b1b23f7afa30e2",
+      "files": 126,
+      "contents": "Complete normalized full Parquet dataset, labels, features, outcomes, ground truth, reports, config, manifest and resumable stage metadata"
+    },
+    {
+      "filename": "incident_lab_02_dynatrace.zip",
+      "bytes": 277592349,
+      "sha256": "4094b0db3fbb63c2f46ea784b46c6f8a70609e7e8c24774a645007a80047245e",
+      "files": 123,
+      "contents": "Dynatrace entities, problem lifecycle and first 45 days of raw metrics"
+    },
+    {
+      "filename": "incident_lab_03_dynatrace.zip",
+      "bytes": 277028128,
+      "sha256": "15bb08893596c902e42f449f830feafc464b85ec9a007d5a4ea111b8c0da39a5",
+      "files": 90,
+      "contents": "Last 45 days of raw Dynatrace metrics"
+    },
+    {
+      "filename": "incident_lab_04_splunk_exports.zip",
+      "bytes": 157123345,
+      "sha256": "250219abf8aff6dc0639d463ea9c29ff11d01fc08d613b3c57e967395cd7056a",
+      "files": 729,
+      "contents": "All Splunk HEC logs, CRM and CMDB CSV exports, both internal mapping schemas, raw source inventory"
+    },
+    {
+      "filename": "incident_live_demo_v1.zip",
+      "bytes": 156409,
+      "sha256": "d036bcf90872c300911f37f929d6f62e7846947066a45c7f03ab23f375af6a12",
+      "archive_files": 44,
+      "contents": "Self-contained frozen HGB live replay, parsers, UI/API, case, docs and tests; no full dataset."
+    }
+  ],
+  "minimum_full_normalized_experiments": [
+    "incident_lab_workbench.zip",
+    "incident_lab_01_normalized.zip"
+  ],
+  "handoff": "INCIDENT_RISK_LOCAL_HANDOFF_BG.md",
+  "collection_context": {
+    "status": "user_planned_not_deployed_or_verified_in_this_chat",
+    "mode": "automated event-driven collection via scheduled Codex tasks",
+    "collector_installations": 6,
+    "composition": "five colleagues laptops plus Damyan laptop",
+    "source_visibility": "systems accessible to each user; overlapping and partial observations expected",
+    "post_collection": "deduplicate while retaining all collector provenance and source revisions",
+    "not_current_focus": [
+      "laptop setup",
+      "schedulers",
+      "collector fleet or orchestration platform",
+      "manual evidence gathering"
+    ],
+    "receipt_fields": [
+      "collector_instance_id",
+      "capture_run_id",
+      "collector_observed_at",
+      "first_available_to_predictor_at"
+    ],
+    "source_identity": [
+      "source_system",
+      "source_tenant",
+      "source_record_id",
+      "record_version"
+    ],
+    "dedup_rules": [
+      "identical copies count once with all provenance",
+      "retain true revisions",
+      "preserve and flag partial/conflicting views",
+      "later fields do not inherit earlier partial-receipt availability",
+      "source-record dedup is separate from cross-system incident-family correlation"
+    ],
+    "availability_rule": "first verifiable availability of that version/content on the actual scoring path; never inferred from event time or another isolated laptop observation",
+    "human_role": "confirm uncertain customer impact/timing/evidence when automation is insufficient",
+    "does_not_block_mock_kumo_baseline": true
+  },
+  "capture_contract_revision": "1.1",
+  "handoff_entrypoint": "00_KUMO_HANDOFF_START_HERE_BG.md",
+  "included_context_files": [
+    "00_KUMO_HANDOFF_START_HERE_BG.md",
+    "INCIDENT_RISK_LOCAL_HANDOFF_BG.md",
+    "INCIDENT_RISK_ARTIFACTS.json",
+    "capture_contract/ENTERPRISE_INCIDENT_CAPTURE_BRIEF_EN.md",
+    "capture_contract/INCIDENT_TRAINING_CAPTURE_CONTRACT_BG.md",
+    "capture_contract/KUMO_CAPTURE_LOCAL_ADDENDUM.md",
+    "capture_contract/incident_capture_requirements.json"
+  ],
+  "bundle_scope": "Context and data contract only; previously delivered source/dataset archives are not embedded again.",
+  "supporting_capture_archive": {
+    "filename": "incident_training_capture_pack_v1.zip",
+    "contract_version": "1.1",
+    "bytes": 24622,
+    "sha256": "024d98175ef0cc8e3de0ba1dee2766432b628deac6deb80528eb0e05067820ec",
+    "contents_also_in_main_handoff": true
+  },
+  "context_file_sha256": {
+    "00_KUMO_HANDOFF_START_HERE_BG.md": "ae852744e010e47afac825c0998e5c9d4a39551425e24e870c5f9acd5a504931",
+    "INCIDENT_RISK_LOCAL_HANDOFF_BG.md": "0879e95e1b18dcc9a7b146425d985f0f0c07fd9f803216e5a8cfea8f7de67c05",
+    "capture_contract/ENTERPRISE_INCIDENT_CAPTURE_BRIEF_EN.md": "1bbf3921a14b0e4956beb397894f0e3602ecdd682adeb4ca3b117323e00668c4",
+    "capture_contract/INCIDENT_TRAINING_CAPTURE_CONTRACT_BG.md": "8ed13ee848bb2c2ee3efa04c2c8584c3e2adf3d4b17e211353b0f84549d55c62",
+    "capture_contract/KUMO_CAPTURE_LOCAL_ADDENDUM.md": "d2c49f16eeaafdf0c9949600852b461a7f163beb129064d66dfae12e6917619a",
+    "capture_contract/incident_capture_requirements.json": "5cb3832a1dd598e12d3214b3d8a9026fca1a62bd9a72825f2c45854961de523a"
+  }
+}

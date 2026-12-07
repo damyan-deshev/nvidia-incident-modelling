@@ -1,0 +1,211 @@
+{
+  "contract_version": "1.1",
+  "date": "2026-12-05",
+  "status": "proposed_collection_contract_not_deployed",
+  "active_engine": "NVIDIA Kumo Engine",
+  "frozen_reference": "HGB v1 must not be modified, tuned or retrained",
+  "target": {
+    "entity": "customer",
+    "anchor": "T",
+    "horizon_hours": 24,
+    "positive": "new observed customer impact onset in (T,T+24h]",
+    "ongoing": "an ongoing episode is not a new onset; a different new episode in the horizon may still make this customer positive",
+    "population": "calendar anchors with explicit observability and production-available eligibility policy"
+  },
+  "universal_envelope": {
+    "required": [
+      "source_system",
+      "source_tenant",
+      "source_record_id",
+      "record_version",
+      "operation",
+      "schema_version",
+      "extracted_at",
+      "time_quality",
+      "provenance_ref"
+    ],
+    "required_or_explicitly_unknown": [
+      "source_recorded_at",
+      "first_available_to_predictor_at"
+    ],
+    "event_clock": "event_time or measurement interval_start/interval_end",
+    "conditional": [
+      "supersedes_version",
+      "effective_from",
+      "effective_to",
+      "collector_version",
+      "payload_hash"
+    ],
+    "revision_policy": "append-only; no overwrite of historical knowledge",
+    "availability_rule": "use only versions demonstrably available by T; never infer historical availability from event_time alone",
+    "collector_receipt_fields": [
+      "collector_instance_id",
+      "capture_run_id",
+      "collector_observed_at",
+      "first_available_to_predictor_at"
+    ]
+  },
+  "continuous_datasets": [
+    "entity_identity_history",
+    "relationship_history",
+    "service_observation_window",
+    "change_event_version",
+    "alert_problem_version",
+    "log_observation",
+    "collection_coverage_window",
+    "intervention_event"
+  ],
+  "label_evidence_datasets": [
+    "customer_impact_assertion_version",
+    "incident_family_link_version",
+    "capture_manifest_version"
+  ],
+  "trace_enrichment": {
+    "fields": [
+      "trace_id",
+      "span_id",
+      "parent_span_id",
+      "links",
+      "service_id",
+      "instance_id",
+      "operation",
+      "span_kind",
+      "start_time",
+      "end_time",
+      "span_status",
+      "protocol_result",
+      "error_type",
+      "deployed_version",
+      "sampling_policy_id",
+      "sampling_stage",
+      "inclusion_probability_if_known",
+      "aggregation_count_if_known",
+      "read_sampling_ratio_if_known",
+      "trace_completeness_status"
+    ],
+    "continuous_baseline_sample": true,
+    "error_slow_enrichment_kept_separate": true,
+    "population_denominator": "independent service/request counts with explicit counting semantics",
+    "forbidden_assumption": "retained span count equals population request count; missing inclusion probability equals 1",
+    "model_representation": "evaluate aggregate service/route/dependency observations first; raw span graph nodes not mandatory",
+    "request_unit_rule": "define request/root/attempt semantics and dedup; population rates need an outcome-independent sample or design-valid weights, otherwise mark sample-conditional"
+  },
+  "outcome_states": [
+    "positive_observed",
+    "negative_matured",
+    "pending",
+    "unknown_or_censored"
+  ],
+  "label_rules": [
+    "coverage and maturity required for negatives",
+    "do not use packet membership or final RCA as earlier features",
+    "preserve all relevant family links",
+    "uncertain onset across target boundary is not arbitrarily assigned",
+    "record interventions without asserting prevented-event counterfactuals",
+    "use the same maturity cutoff for positive and negative anchor cohorts in train/calibration",
+    "input coverage and independently verified outcome availability are separate states"
+  ],
+  "pilot_planning_assumptions": {
+    "not_a_production_sla": true,
+    "not_a_vendor_requirement": true,
+    "telemetry_interval_minutes": [
+      1,
+      5
+    ],
+    "largest_detailed_feature_lookback_hours": 168,
+    "prediction_horizon_hours": 24,
+    "detection_lag_allowance_hours": 48,
+    "export_lag_allowance_hours": 6,
+    "minimum_buffer_from_formula_hours": 246,
+    "proposed_detailed_buffer_hours": 336,
+    "buffer_formula": "H+B+D+E before margin",
+    "proposed_compact_history_and_selected_exports_retention_months": 6,
+    "post_recovery_capture_hours": 24,
+    "production_label_maturity_hours": null,
+    "notes": "Estimate production maturity from reporting delays and corrections; 72h is the legacy simulator setting only. Validate capture volumes and actual source retention before rollout."
+  },
+  "human_confirmation": [
+    "customer/app/journey impact or uncertainty",
+    "onset/recovery time or bounds",
+    "evidence references and availability",
+    "shared incident family links",
+    "action/recovery verification"
+  ],
+  "acceptance_checks": [
+    "historical replay",
+    "future isolation",
+    "label maturity",
+    "coverage reporting",
+    "sampling provenance and denominators",
+    "family grouping",
+    "export restore after source retention",
+    "source reconciliation"
+  ],
+  "kumo_experiment": {
+    "arms": {
+      "A": "entities/mappings/metrics/changes plus common baseline telemetry coverage",
+      "B": "A plus as-known historical incidents",
+      "C0": "B plus trace sampling/coverage metadata as features",
+      "C": "C0 plus trace content/aggregates",
+      "D": "optional C plus log signals"
+    },
+    "controlled": [
+      "labels",
+      "anchors",
+      "time cutoffs",
+      "splits",
+      "tuning budget",
+      "seed policy"
+    ],
+    "measures": [
+      "precision at fixed alert workload",
+      "incident-level recall",
+      "lead time",
+      "calibration",
+      "data and compute cost"
+    ],
+    "synthetic_claim_limit": "mechanics and time-contract validation only; enterprise value requires real historical/shadow evaluation",
+    "contrasts": {
+      "B-A": "past-incident history value",
+      "C-C0": "trace-content value beyond coverage"
+    },
+    "future_isolation": "as-of row versions and train-fitted statistics/preprocessing must not use future cohorts",
+    "first_deliverable": "Actual Kumo fit/predict and relational baseline on existing synthetic data; trace additions and production capture follow rather than block this step."
+  },
+  "collection_context": {
+    "status": "user_planned_not_deployed_or_verified_in_this_chat",
+    "mode": "automated event-driven collection via scheduled Codex tasks",
+    "collector_installations": 6,
+    "composition": "five colleagues laptops plus Damyan laptop",
+    "source_visibility": "systems accessible to each user; overlapping and partial observations expected",
+    "post_collection": "deduplicate while retaining all collector provenance and source revisions",
+    "not_current_focus": [
+      "laptop setup",
+      "schedulers",
+      "collector fleet or orchestration platform",
+      "manual evidence gathering"
+    ],
+    "receipt_fields": [
+      "collector_instance_id",
+      "capture_run_id",
+      "collector_observed_at",
+      "first_available_to_predictor_at"
+    ],
+    "source_identity": [
+      "source_system",
+      "source_tenant",
+      "source_record_id",
+      "record_version"
+    ],
+    "dedup_rules": [
+      "identical copies count once with all provenance",
+      "retain true revisions",
+      "preserve and flag partial/conflicting views",
+      "later fields do not inherit earlier partial-receipt availability",
+      "source-record dedup is separate from cross-system incident-family correlation"
+    ],
+    "availability_rule": "first verifiable availability of that version/content on the actual scoring path; never inferred from event time or another isolated laptop observation",
+    "human_role": "confirm uncertain customer impact/timing/evidence when automation is insufficient",
+    "does_not_block_mock_kumo_baseline": true
+  }
+}

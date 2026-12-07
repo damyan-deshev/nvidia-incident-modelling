@@ -1,0 +1,37 @@
+{
+  "dataset": "Synthetic Incident Lab v1.0",
+  "synthetic_only": true,
+  "extract_into_same_parent": true,
+  "archive_root": "incident_synth/",
+  "quick_start": "workbench includes output/smoke; workbench + archive 01 is enough for normalized full-data experiments",
+  "archives": [
+    {
+      "filename": "incident_lab_01_normalized.zip",
+      "bytes": 456338484,
+      "sha256": "6939af32c0b8d60533f4bf41fbfdd10746d62bbdd70871a238b1b23f7afa30e2",
+      "files": 126,
+      "contents": "Complete normalized full Parquet dataset, labels, features, outcomes, ground truth, reports, config, manifest and resumable stage metadata"
+    },
+    {
+      "filename": "incident_lab_02_dynatrace.zip",
+      "bytes": 277592349,
+      "sha256": "4094b0db3fbb63c2f46ea784b46c6f8a70609e7e8c24774a645007a80047245e",
+      "files": 123,
+      "contents": "Dynatrace entities, problem lifecycle and first 45 days of raw metrics"
+    },
+    {
+      "filename": "incident_lab_03_dynatrace.zip",
+      "bytes": 277028128,
+      "sha256": "15bb08893596c902e42f449f830feafc464b85ec9a007d5a4ea111b8c0da39a5",
+      "files": 90,
+      "contents": "Last 45 days of raw Dynatrace metrics"
+    },
+    {
+      "filename": "incident_lab_04_splunk_exports.zip",
+      "bytes": 157123345,
+      "sha256": "250219abf8aff6dc0639d463ea9c29ff11d01fc08d613b3c57e967395cd7056a",
+      "files": 729,
+      "contents": "All Splunk HEC logs, CRM and CMDB CSV exports, both internal mapping schemas, raw source inventory"
+    }
+  ]
+}

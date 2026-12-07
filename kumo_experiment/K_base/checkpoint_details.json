@@ -1,0 +1,7 @@
+{
+  "epoch": 7,
+  "global_step": 256,
+  "tensor_count": 277,
+  "parameters_and_buffers": 112640,
+  "model_sha256": "01bfd7dbb3a6be63e62c0218aa69720524777f922d4aa4bce6092d037004ce00"
+}

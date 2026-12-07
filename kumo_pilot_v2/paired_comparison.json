@@ -1,0 +1,682 @@
+{
+  "paired_rows": 36864,
+  "prevalence": 0.012017144097222222,
+  "independent_incident_families": 208,
+  "bootstrap": {
+    "method": "paired two-day calendar blocks merged across shared incident families",
+    "clusters": [
+      [
+        1791763200000,
+        1791849600000
+      ],
+      [
+        1791936000000,
+        1792022400000
+      ],
+      [
+        1792108800000,
+        1792195200000
+      ],
+      [
+        1792281600000,
+        1792368000000
+      ],
+      [
+        1792454400000,
+        1792540800000
+      ],
+      [
+        1792627200000,
+        1792713600000
+      ],
+      [
+        1792800000000,
+        1792886400000
+      ],
+      [
+        1792972800000,
+        1793059200000
+      ],
+      [
+        1793145600000,
+        1793232000000
+      ]
+    ],
+    "samples": 1000,
+    "delta_AP_95pct": [
+      -0.003764275541635233,
+      0.0013290653073928585,
+      0.009503780928762435
+    ],
+    "delta_Brier_95pct": [
+      -3.946705255657434e-05,
+      1.1884607374668121e-05,
+      5.947090685367584e-05
+    ]
+  },
+  "arms": {
+    "K_base": {
+      "rows": 36864,
+      "positives": 443,
+      "prevalence": 0.012017144097222222,
+      "average_precision": 0.039461129388486206,
+      "roc_auc": 0.7317412256206466,
+      "brier": 0.01170932884760006,
+      "log_loss": 0.06036679382267803,
+      "alerts": 263,
+      "true_alerts": 22,
+      "false_alerts": 241,
+      "alert_rate": 0.007134331597222222,
+      "precision": 0.08365019011406843,
+      "recall": 0.04966139954853273,
+      "daily_top_1pct": {
+        "alerts": 378,
+        "precision": 0.07407407407407407,
+        "recall": 0.06320541760722348
+      },
+      "family": {
+        "count": 208,
+        "alerted": 20,
+        "recall": 0.09615384615384616,
+        "median_best_daily_lead_hours": 4.833314166666666,
+        "daily_budget_recall": 0.11057692307692307
+      },
+      "calibration_bins": [
+        {
+          "n": 9805,
+          "mean_score": 0.0033840585965663195,
+          "observed": 0.0022437531871494134
+        },
+        {
+          "n": 12419,
+          "mean_score": 0.007419525180011988,
+          "observed": 0.008696352363314277
+        },
+        {
+          "n": 10978,
+          "mean_score": 0.013633412308990955,
+          "observed": 0.014210238659136456
+        },
+        {
+          "n": 2368,
+          "mean_score": 0.029218290001153946,
+          "observed": 0.029138513513513514
+        },
+        {
+          "n": 1294,
+          "mean_score": 0.05339142307639122,
+          "observed": 0.06800618238021638
+        }
+      ]
+    },
+    "K_plus_chronos": {
+      "rows": 36864,
+      "positives": 443,
+      "prevalence": 0.012017144097222222,
+      "average_precision": 0.04053317987344902,
+      "roc_auc": 0.7292868581077459,
+      "brier": 0.011721187608491238,
+      "log_loss": 0.06086648887467957,
+      "alerts": 301,
+      "true_alerts": 24,
+      "false_alerts": 277,
+      "alert_rate": 0.008165147569444444,
+      "precision": 0.07973421926910298,
+      "recall": 0.05417607223476298,
+      "daily_top_1pct": {
+        "alerts": 378,
+        "precision": 0.07407407407407407,
+        "recall": 0.06320541760722348
+      },
+      "family": {
+        "count": 208,
+        "alerted": 22,
+        "recall": 0.10576923076923077,
+        "median_best_daily_lead_hours": 4.470422777777777,
+        "daily_budget_recall": 0.1201923076923077
+      },
+      "calibration_bins": [
+        {
+          "n": 35,
+          "mean_score": 0.00499158026650548,
+          "observed": 0.0
+        },
+        {
+          "n": 24828,
+          "mean_score": 0.006857472471892834,
+          "observed": 0.0064846141453198
+        },
+        {
+          "n": 10039,
+          "mean_score": 0.012745600193738937,
+          "observed": 0.01693395756549457
+        },
+        {
+          "n": 1076,
+          "mean_score": 0.03379424661397934,
+          "observed": 0.04275092936802974
+        },
+        {
+          "n": 718,
+          "mean_score": 0.0710039883852005,
+          "observed": 0.07381615598885793
+        },
+        {
+          "n": 168,
+          "mean_score": 0.11637379229068756,
+          "observed": 0.07738095238095238
+        }
+      ]
+    }
+  },
+  "delta_AP": 0.001072050484962811,
+  "delta_Brier": 1.1858760891178197e-05,
+  "training_costs": {
+    "K_base": {
+      "seconds": 418.90778825012967,
+      "metrics": {
+        "val_loss": 0.054966893047094345,
+        "val_ap": 0.019161516800522804,
+        "val_auroc": 0.649262011051178,
+        "test_loss": 0.05452561005949974,
+        "test_ap": 0.023492159321904182,
+        "test_auroc": 0.7276764512062073,
+        "train_loss": 0.05318443477153778,
+        "train_ap": 0.04350372403860092,
+        "train_auroc": 0.7614074945449829
+      },
+      "original_bundle": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_pilot_v2/K_base/scratch/trainers/0368f8e9e3a54188ae3a309ccf5b62db/runs/0368f8e9e3a54188ae3a309ccf5b62db-fit-a37ed8b92c084d7e84f286c5ec3cdc8f/published-model",
+      "accelerator": "mps",
+      "engine": "1.1.0"
+    },
+    "K_plus_chronos": {
+      "seconds": 361.6759883747436,
+      "metrics": {
+        "val_loss": 0.05318763479590416,
+        "val_ap": 0.03036341816186905,
+        "val_auroc": 0.6667917370796204,
+        "test_loss": 0.05664326623082161,
+        "test_ap": 0.02120593748986721,
+        "test_auroc": 0.7198534607887268,
+        "train_loss": 0.05359240993857384,
+        "train_ap": 0.05035514011979103,
+        "train_auroc": 0.72786545753479
+      },
+      "original_bundle": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_pilot_v2/K_plus_chronos/scratch/trainers/026d13d0094243fea51eb5e0f9ec05ef/runs/026d13d0094243fea51eb5e0f9ec05ef-fit-0e7a441f2f3f49498e2f889967e1692d/published-model",
+      "accelerator": "mps",
+      "engine": "1.1.0"
+    }
+  },
+  "forecast_costs": {
+    "origins": 77,
+    "service_origins": 339532,
+    "variates": 5,
+    "total_seconds": 2659.4441547488677,
+    "median_origin_seconds": 32.949051767005585,
+    "p95_origin_seconds": 33.64624910920393,
+    "peak_process_rss_bytes": 4122910720,
+    "cache_bytes": 2145682614,
+    "model_bytes": 946792586,
+    "raw_invalid_fraction": {
+      "steps": 1.5984668068376262e-05,
+      "max": 9.060319870579386e-05,
+      "sum": 3.911357313306272e-06
+    },
+    "gpu_peak_allocated_bytes": 1374056448,
+    "gpu_peak_reserved_bytes": 1533018112
+  },
+  "forecast_coverage": {
+    "all_required_service_origins": true,
+    "finite_feature_rows": true,
+    "origin_and_availability_checks": true
+  },
+  "all_calendar_test": true,
+  "seed_count": 3,
+  "matched_realized_hyperparameters": [
+    "canonical",
+    "_seed20261205",
+    "_seed20261206"
+  ],
+  "seeds": [
+    {
+      "seed": 20261204,
+      "arms": {
+        "K_base": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.039461129388486206,
+          "roc_auc": 0.7317412256206466,
+          "brier": 0.01170932884760006,
+          "log_loss": 0.06036679382267803,
+          "alerts": 263,
+          "true_alerts": 22,
+          "false_alerts": 241,
+          "alert_rate": 0.007134331597222222,
+          "precision": 0.08365019011406843,
+          "recall": 0.04966139954853273,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.07407407407407407,
+            "recall": 0.06320541760722348
+          },
+          "family": {
+            "count": 208,
+            "alerted": 20,
+            "recall": 0.09615384615384616,
+            "median_best_daily_lead_hours": 4.833314166666666,
+            "daily_budget_recall": 0.11057692307692307
+          },
+          "calibration_bins": [
+            {
+              "n": 9805,
+              "mean_score": 0.0033840585965663195,
+              "observed": 0.0022437531871494134
+            },
+            {
+              "n": 12419,
+              "mean_score": 0.007419525180011988,
+              "observed": 0.008696352363314277
+            },
+            {
+              "n": 10978,
+              "mean_score": 0.013633412308990955,
+              "observed": 0.014210238659136456
+            },
+            {
+              "n": 2368,
+              "mean_score": 0.029218290001153946,
+              "observed": 0.029138513513513514
+            },
+            {
+              "n": 1294,
+              "mean_score": 0.05339142307639122,
+              "observed": 0.06800618238021638
+            }
+          ]
+        },
+        "K_plus_chronos": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.04053317987344902,
+          "roc_auc": 0.7292868581077459,
+          "brier": 0.011721187608491238,
+          "log_loss": 0.06086648887467957,
+          "alerts": 301,
+          "true_alerts": 24,
+          "false_alerts": 277,
+          "alert_rate": 0.008165147569444444,
+          "precision": 0.07973421926910298,
+          "recall": 0.05417607223476298,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.07407407407407407,
+            "recall": 0.06320541760722348
+          },
+          "family": {
+            "count": 208,
+            "alerted": 22,
+            "recall": 0.10576923076923077,
+            "median_best_daily_lead_hours": 4.470422777777777,
+            "daily_budget_recall": 0.1201923076923077
+          },
+          "calibration_bins": [
+            {
+              "n": 35,
+              "mean_score": 0.00499158026650548,
+              "observed": 0.0
+            },
+            {
+              "n": 24828,
+              "mean_score": 0.006857472471892834,
+              "observed": 0.0064846141453198
+            },
+            {
+              "n": 10039,
+              "mean_score": 0.012745600193738937,
+              "observed": 0.01693395756549457
+            },
+            {
+              "n": 1076,
+              "mean_score": 0.03379424661397934,
+              "observed": 0.04275092936802974
+            },
+            {
+              "n": 718,
+              "mean_score": 0.0710039883852005,
+              "observed": 0.07381615598885793
+            },
+            {
+              "n": 168,
+              "mean_score": 0.11637379229068756,
+              "observed": 0.07738095238095238
+            }
+          ]
+        }
+      },
+      "delta_AP": 0.001072050484962811,
+      "delta_Brier": 1.1858760891178197e-05
+    },
+    {
+      "seed": 20261205,
+      "arms": {
+        "K_base": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.04386336704657948,
+          "roc_auc": 0.7165282686426722,
+          "brier": 0.01169241186052957,
+          "log_loss": 0.06067781169132777,
+          "alerts": 506,
+          "true_alerts": 48,
+          "false_alerts": 458,
+          "alert_rate": 0.013726128472222222,
+          "precision": 0.09486166007905138,
+          "recall": 0.10835214446952596,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.10052910052910052,
+            "recall": 0.08577878103837472
+          },
+          "family": {
+            "count": 208,
+            "alerted": 25,
+            "recall": 0.1201923076923077,
+            "median_best_daily_lead_hours": 6.736969722222222,
+            "daily_budget_recall": 0.1201923076923077
+          },
+          "calibration_bins": [
+            {
+              "n": 4855,
+              "mean_score": 0.004877468571066856,
+              "observed": 0.002677651905252317
+            },
+            {
+              "n": 19158,
+              "mean_score": 0.007183962035924196,
+              "observed": 0.007777429794341789
+            },
+            {
+              "n": 10871,
+              "mean_score": 0.013109835796058178,
+              "observed": 0.014994020789255819
+            },
+            {
+              "n": 872,
+              "mean_score": 0.024770095944404602,
+              "observed": 0.03096330275229358
+            },
+            {
+              "n": 992,
+              "mean_score": 0.09130118042230606,
+              "observed": 0.07963709677419355
+            },
+            {
+              "n": 116,
+              "mean_score": 0.1011437475681305,
+              "observed": 0.10344827586206896
+            }
+          ]
+        },
+        "K_plus_chronos": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.037018038740358854,
+          "roc_auc": 0.7316006882889421,
+          "brier": 0.011726238391157443,
+          "log_loss": 0.06057424329795835,
+          "alerts": 347,
+          "true_alerts": 21,
+          "false_alerts": 326,
+          "alert_rate": 0.009412977430555556,
+          "precision": 0.06051873198847262,
+          "recall": 0.04740406320541761,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.06349206349206349,
+            "recall": 0.05417607223476298
+          },
+          "family": {
+            "count": 208,
+            "alerted": 19,
+            "recall": 0.09134615384615384,
+            "median_best_daily_lead_hours": 5.039155833333333,
+            "daily_budget_recall": 0.09615384615384616
+          },
+          "calibration_bins": [
+            {
+              "n": 11512,
+              "mean_score": 0.003552794922143221,
+              "observed": 0.002692842251563586
+            },
+            {
+              "n": 11457,
+              "mean_score": 0.00726044736802578,
+              "observed": 0.009164702801780571
+            },
+            {
+              "n": 9331,
+              "mean_score": 0.013851801864802837,
+              "observed": 0.014146393741292467
+            },
+            {
+              "n": 3465,
+              "mean_score": 0.029699433594942093,
+              "observed": 0.03261183261183261
+            },
+            {
+              "n": 1098,
+              "mean_score": 0.058785416185855865,
+              "observed": 0.056466302367941715
+            },
+            {
+              "n": 1,
+              "mean_score": 0.10563156008720398,
+              "observed": 0.0
+            }
+          ]
+        }
+      },
+      "delta_AP": -0.006845328306220623,
+      "delta_Brier": 3.382653062787393e-05
+    },
+    {
+      "seed": 20261206,
+      "arms": {
+        "K_base": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.04149942789256935,
+          "roc_auc": 0.718875319555861,
+          "brier": 0.011700108081581725,
+          "log_loss": 0.060571922118295735,
+          "alerts": 434,
+          "true_alerts": 34,
+          "false_alerts": 400,
+          "alert_rate": 0.011773003472222222,
+          "precision": 0.07834101382488479,
+          "recall": 0.07674943566591422,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.0873015873015873,
+            "recall": 0.0744920993227991
+          },
+          "family": {
+            "count": 208,
+            "alerted": 18,
+            "recall": 0.08653846153846154,
+            "median_best_daily_lead_hours": 5.510240138888889,
+            "daily_budget_recall": 0.10096153846153846
+          },
+          "calibration_bins": [
+            {
+              "n": 8290,
+              "mean_score": 0.004002304747700691,
+              "observed": 0.0028950542822677927
+            },
+            {
+              "n": 13905,
+              "mean_score": 0.007370822597295046,
+              "observed": 0.008414239482200648
+            },
+            {
+              "n": 12422,
+              "mean_score": 0.013150661252439022,
+              "observed": 0.013846401545644824
+            },
+            {
+              "n": 1024,
+              "mean_score": 0.029827406629920006,
+              "observed": 0.0400390625
+            },
+            {
+              "n": 1223,
+              "mean_score": 0.06514158099889755,
+              "observed": 0.07277187244480784
+            }
+          ]
+        },
+        "K_plus_chronos": {
+          "rows": 36864,
+          "positives": 443,
+          "prevalence": 0.012017144097222222,
+          "average_precision": 0.03800122729382945,
+          "roc_auc": 0.7175097677319221,
+          "brier": 0.01172312545281549,
+          "log_loss": 0.06087655825898045,
+          "alerts": 301,
+          "true_alerts": 25,
+          "false_alerts": 276,
+          "alert_rate": 0.008165147569444444,
+          "precision": 0.08305647840531562,
+          "recall": 0.056433408577878104,
+          "daily_top_1pct": {
+            "alerts": 378,
+            "precision": 0.07936507936507936,
+            "recall": 0.06772009029345373
+          },
+          "family": {
+            "count": 208,
+            "alerted": 22,
+            "recall": 0.10576923076923077,
+            "median_best_daily_lead_hours": 4.586914583333333,
+            "daily_budget_recall": 0.1201923076923077
+          },
+          "calibration_bins": [
+            {
+              "n": 9154,
+              "mean_score": 0.0037997744511812925,
+              "observed": 0.003386497705920909
+            },
+            {
+              "n": 12179,
+              "mean_score": 0.007279006764292717,
+              "observed": 0.0078003120124804995
+            },
+            {
+              "n": 12759,
+              "mean_score": 0.014063535258173943,
+              "observed": 0.015048201269691983
+            },
+            {
+              "n": 1922,
+              "mean_score": 0.028211206197738647,
+              "observed": 0.033818938605619145
+            },
+            {
+              "n": 850,
+              "mean_score": 0.06498479098081589,
+              "observed": 0.07058823529411765
+            }
+          ]
+        }
+      },
+      "delta_AP": -0.003498200598739898,
+      "delta_Brier": 2.301737123376439e-05
+    }
+  ],
+  "mean_delta_AP_across_seeds": -0.003090492806665903,
+  "equal_workload": [
+    {
+      "phase": "validation",
+      "model": "Monitoring",
+      "daily_fraction": 0.01,
+      "alerts": 315,
+      "true_alerts": 7,
+      "precision": 0.022222222222222223,
+      "recall": 0.020527859237536656,
+      "incident_families_hit": 6
+    },
+    {
+      "phase": "validation",
+      "model": "K_base",
+      "daily_fraction": 0.01,
+      "alerts": 315,
+      "true_alerts": 19,
+      "precision": 0.06031746031746032,
+      "recall": 0.05571847507331378,
+      "incident_families_hit": 17
+    },
+    {
+      "phase": "validation",
+      "model": "K_plus_chronos",
+      "daily_fraction": 0.01,
+      "alerts": 315,
+      "true_alerts": 15,
+      "precision": 0.047619047619047616,
+      "recall": 0.04398826979472141,
+      "incident_families_hit": 14
+    },
+    {
+      "phase": "test",
+      "model": "Monitoring",
+      "daily_fraction": 0.01,
+      "alerts": 378,
+      "true_alerts": 12,
+      "precision": 0.031746031746031744,
+      "recall": 0.02708803611738149,
+      "incident_families_hit": 11
+    },
+    {
+      "phase": "test",
+      "model": "K_base",
+      "daily_fraction": 0.01,
+      "alerts": 378,
+      "true_alerts": 28,
+      "precision": 0.07407407407407407,
+      "recall": 0.06320541760722348,
+      "incident_families_hit": 23
+    },
+    {
+      "phase": "test",
+      "model": "K_plus_chronos",
+      "daily_fraction": 0.01,
+      "alerts": 378,
+      "true_alerts": 28,
+      "precision": 0.07407407407407407,
+      "recall": 0.06320541760722348,
+      "incident_families_hit": 25
+    }
+  ],
+  "strict_monitoring_guard": {
+    "validation": {
+      "threshold_z": 3,
+      "alerts": 22977,
+      "true_alerts": 290,
+      "precision": 0.012621316969143056,
+      "recall": 0.8504398826979472
+    },
+    "test": {
+      "threshold_z": 3,
+      "alerts": 27489,
+      "true_alerts": 380,
+      "precision": 0.0138237113027029,
+      "recall": 0.8577878103837472
+    }
+  },
+  "monitoring_AP": 0.024616502956232487
+}

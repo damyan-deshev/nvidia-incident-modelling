@@ -1,0 +1,12 @@
+{
+  "completed_at": "2026-12-05T17:39:57.010133+00:00",
+  "status": "complete",
+  "base_acceptance": true,
+  "augmented_acceptance": true,
+  "both_ui_replays_exit_zero": true,
+  "chronos_origins": 77,
+  "cohort_customers": 64,
+  "test_anchors": 1152,
+  "final_report": "REPORT_BG.md",
+  "reproduce": "run_all.sh"
+}

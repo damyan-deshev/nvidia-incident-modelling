@@ -1,0 +1,74 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-06T00:11:29.396218+00:00",
+  "cohort": 2048,
+  "models": [
+    "K_base_seed20261205",
+    "K_plus_chronos_seed20261206",
+    "K_plus_chronos",
+    "K_base",
+    "K_base_seed20261206",
+    "K_plus_chronos_seed20261205"
+  ],
+  "checks": {
+    "K_base_seed20261205": true,
+    "K_plus_chronos_seed20261206": true,
+    "K_plus_chronos": true,
+    "K_base": true,
+    "K_base_seed20261206": true,
+    "K_plus_chronos_seed20261205": true,
+    "forecast_acceptance": true,
+    "robust_replay_acceptance": true,
+    "replay_controls": true,
+    "STRIX_BACKUP_VERIFICATION": true,
+    "browser_qa": true
+  },
+  "demo_url": "http://127.0.0.1:8875/",
+  "demo_customer": "CO-025214",
+  "replay": {
+    "K_base": {
+      "rising": {
+        "stages": 16,
+        "initial_score": 0.009528730064630508,
+        "peak_score": 0.05492553487420082,
+        "alert_stages": [
+          4
+        ],
+        "monitoring_peak": 2.7766567762945225
+      },
+      "benign": {
+        "stages": 16,
+        "initial_score": 0.009528730064630508,
+        "peak_score": 0.00962172169238329,
+        "alert_stages": [],
+        "monitoring_peak": 1.4021426750702748
+      }
+    },
+    "K_plus_chronos": {
+      "rising": {
+        "stages": 16,
+        "initial_score": 0.009181518107652664,
+        "peak_score": 0.11738545447587967,
+        "alert_stages": [
+          5,
+          6,
+          7
+        ],
+        "monitoring_peak": 2.7766567762945225
+      },
+      "benign": {
+        "stages": 16,
+        "initial_score": 0.009181518107652664,
+        "peak_score": 0.010231377556920052,
+        "alert_stages": [],
+        "monitoring_peak": 1.4021426750702748
+      }
+    }
+  },
+  "primary_model": "K_base",
+  "chronos_customer_impact_uplift": "not confirmed across three paired seeds",
+  "monitoring": "local ordinary and robust historical comparator",
+  "davis_engine_executed": false,
+  "original_generator_modified": false,
+  "hgb": "frozen"
+}

@@ -1,0 +1,137 @@
+{
+  "config": {
+    "burn_in_days": 7,
+    "days": 90,
+    "horizon_hours": 24,
+    "logs_per_day": 40000,
+    "n_apps": 3000,
+    "n_companies": 30000,
+    "n_hosts": 3000,
+    "n_services": 6000,
+    "schema_version": "1.0",
+    "seed": 20261204,
+    "start_ms": 1785542400000,
+    "step_minutes": 60,
+    "train_days": 54,
+    "validation_days": 18
+  },
+  "dataset": "full",
+  "kumo": {
+    "preparation_executed": true,
+    "scope": "precomputed feature anchor plumbing adapter, not full temporal relational graph training",
+    "source_commit": "3f8dcf3765c8d5b399d6609d5da1eb05cdb785f4",
+    "training_executed": false
+  },
+  "manifest": {
+    "failed_files": [],
+    "payload_bytes": 1181479832,
+    "verified_files": 1056
+  },
+  "normalized_rows": {
+    "app_service_history": 6000,
+    "applications": 3000,
+    "change_outcomes": 30873,
+    "changes": 30873,
+    "ci_entity_map": 9589,
+    "cmdb_ci": 3000,
+    "companies": 30000,
+    "customer_app_history": 89880,
+    "customer_impacts": 29075,
+    "episodes": 9150,
+    "exposures": 139860,
+    "features": 2490000,
+    "hosts": 3000,
+    "incidents": 2321,
+    "labels": 2490000,
+    "metrics": 12933943,
+    "service_dependencies": 5337,
+    "service_host_history": 6589,
+    "services": 6000
+  },
+  "reference_model": {
+    "feature_allowlist": [
+      "max_error_rate_6h",
+      "max_latency_p95_ms_6h",
+      "max_cpu_percent_6h",
+      "max_memory_percent_6h",
+      "recent_change_count_24h",
+      "high_risk_change_count_24h",
+      "known_planned_change_count_24h",
+      "app_count",
+      "telemetry_coverage"
+    ],
+    "name": "HistGradientBoostingClassifier",
+    "test_app_count_control": {
+      "average_precision": 0.016146310757350783,
+      "brier": 0.011671961138791181,
+      "n": 539601,
+      "positives": 6385,
+      "prevalence": 0.01183281721123571,
+      "roc_auc": 0.6137801608934231
+    },
+    "test_hash_control": {
+      "average_precision": 0.011806685619141354,
+      "brier": null,
+      "n": 539601,
+      "positives": 6385,
+      "prevalence": 0.01183281721123571,
+      "roc_auc": 0.5023433322911307
+    },
+    "test_model": {
+      "average_precision": 0.02298698444810403,
+      "brier": 0.011645383859654438,
+      "n": 539601,
+      "positives": 6385,
+      "prevalence": 0.01183281721123571,
+      "roc_auc": 0.6522492506103887
+    },
+    "top_one_percent_per_day": {
+      "alerted_anchors": 5400,
+      "alerted_incident_families": 70,
+      "incident_family_recall": 0.14112903225806453,
+      "median_max_lead_hours_per_alerted_family": 9.149916666666666,
+      "precision": 0.047592592592592596,
+      "recall": 0.040250587314017226,
+      "represented_incident_families": 496,
+      "true_positive_anchors": 257
+    },
+    "train_rows": 250000
+  },
+  "runtime": "Python 3.12.16; see requirements-lock.txt",
+  "smoke": {
+    "independent_replay_identical_files": 179,
+    "injected_faults_detected": 8,
+    "verified_payload_files": 192
+  },
+  "source_counts": {
+    "audit_events": 30873,
+    "base_log_events": 3600000,
+    "entity_counts": {
+      "APPLICATION": 3000,
+      "HOST": 3000,
+      "SERVICE": 6000
+    },
+    "entity_pages": 31,
+    "events_by_index": {
+      "application": 1729330,
+      "change_audit": 30873,
+      "edge": 1224109,
+      "infrastructure": 646561
+    },
+    "hec_buckets": 360,
+    "hec_events": 3630873,
+    "metric_points": 64669715,
+    "metric_query_responses": 4230,
+    "problem_states": 4638,
+    "telemetry_rows": 12933943
+  },
+  "synthetic_only": true,
+  "validation": {
+    "checks": 127,
+    "failed_checks": {},
+    "feature_recomputation_rows": 210,
+    "logical_probe_sha256": "68b1ec67e1c20bc3449f86cdc16e936cfeef83e1669e8ef0411b026b567b5d50",
+    "passed": true,
+    "sampled_raw_metric_values": 135
+  }
+}

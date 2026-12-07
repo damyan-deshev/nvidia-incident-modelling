@@ -1,0 +1,48 @@
+[
+  {
+    "customer": "CO-016295",
+    "passed": false,
+    "checks": [
+      {
+        "weights_unchanged": true,
+        "monitor_quiet_all_steps": true,
+        "starts_below_model_threshold": true,
+        "has_crossing": false,
+        "score_increases": true,
+        "source": "controlled synthetic stream, outcomes unused in generation"
+      },
+      {
+        "weights_unchanged": true,
+        "monitor_quiet_all_steps": true,
+        "starts_below_model_threshold": true,
+        "has_crossing": false,
+        "score_increases": true,
+        "source": "controlled synthetic stream, outcomes unused in generation",
+        "benign_no_alert": true
+      }
+    ]
+  },
+  {
+    "customer": "CO-025214",
+    "passed": true,
+    "checks": [
+      {
+        "weights_unchanged": true,
+        "monitor_quiet_all_steps": true,
+        "starts_below_model_threshold": true,
+        "has_crossing": true,
+        "score_increases": true,
+        "source": "controlled synthetic stream, outcomes unused in generation"
+      },
+      {
+        "weights_unchanged": true,
+        "monitor_quiet_all_steps": true,
+        "starts_below_model_threshold": true,
+        "has_crossing": false,
+        "score_increases": true,
+        "source": "controlled synthetic stream, outcomes unused in generation",
+        "benign_no_alert": true
+      }
+    ]
+  }
+]

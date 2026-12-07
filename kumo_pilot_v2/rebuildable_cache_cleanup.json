@@ -1,0 +1,19 @@
+{
+  "removed_generated_snapshot_caches": [
+    "kumo_pilot_v2/K_base/scratch/snapshots",
+    "kumo_pilot_v2/K_base_seed20261205/scratch/snapshots",
+    "kumo_pilot_v2/K_base_seed20261206/scratch/snapshots",
+    "kumo_pilot_v2/K_plus_chronos/scratch/snapshots",
+    "kumo_pilot_v2/K_plus_chronos_seed20261205/scratch/snapshots",
+    "kumo_pilot_v2/K_plus_chronos_seed20261206/scratch/snapshots",
+    "kumo_pilot_v2/demo/rising/K_base/scratch/snapshots",
+    "kumo_pilot_v2/demo/benign/K_base/scratch/snapshots",
+    "kumo_pilot_v2/robust_screen/rising/K_base/scratch/snapshots",
+    "kumo_pilot_v2/robust_screen/benign/K_base/scratch/snapshots",
+    "kumo_pilot_v2/rejected_robust_demo_001/rising/K_base/scratch/snapshots",
+    "kumo_pilot_v2/rejected_robust_demo_CO-016295/rising/K_base/scratch/snapshots",
+    "kumo_pilot_v2/rejected_robust_demo_CO-016295/benign/K_base/scratch/snapshots",
+    "kumo_pilot_v2/rejected_robust_demo_retry_1796513995453142000/rising/K_base/scratch/snapshots"
+  ],
+  "preserved": "Published model bundles, inputs, predictions, metrics, trainer logs and source data"
+}

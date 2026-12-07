@@ -1,0 +1,32 @@
+{
+  "audit_stage": "post-fit operational timing audit; no model, threshold or cohort selection",
+  "common_input_cutoff": "T",
+  "common_simulated_decision_clock": "T + 60 seconds for both arms",
+  "processing_budget_seconds": 60.0,
+  "original_label_contract": "(T, T + 24 hours]; original maturity boundaries retained",
+  "shifted_24h_window_label_changes": 0,
+  "labels_audited": 4928,
+  "test_metrics_unchanged_under_common_decision_clock": true,
+  "forecast_generation_max_seconds": 8.475559857964981,
+  "measured_replay_generation_plus_score_seconds": {
+    "K_base": [
+      2.7430183328688145,
+      2.5143949170596898,
+      2.470553499646485,
+      0.8636681661009789
+    ],
+    "K_plus_chronos": [
+      10.703038331936114,
+      10.482231374247931,
+      10.498650779016316,
+      8.854151812789496
+    ]
+  },
+  "measured_replay_paths_within_budget": true,
+  "fixed_threshold_family_lead_hours_after_delay": {
+    "K_base": null,
+    "K_plus_chronos": 4.703597222222222
+  },
+  "measurement_scope": "warm loaded numerical inference plus replay score path; cross-host transport and cold startup excluded",
+  "simulation_scope": "common deadline feasibility audit; historical inputs remain frozen at T; moving-clock live deployment not measured"
+}

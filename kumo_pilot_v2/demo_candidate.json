@@ -1,0 +1,41 @@
+{
+  "customer_id": "CO-027647",
+  "T": 1790208000000,
+  "services": [
+    "SERVICE-00000000000002E9",
+    "SERVICE-00000000000004FF",
+    "SERVICE-0000000000000665",
+    "SERVICE-00000000000006E4",
+    "SERVICE-0000000000000BB1",
+    "SERVICE-0000000000000BE9",
+    "SERVICE-0000000000000BF9",
+    "SERVICE-0000000000000BFE",
+    "SERVICE-0000000000000C02",
+    "SERVICE-0000000000000C0A",
+    "SERVICE-0000000000000C30",
+    "SERVICE-0000000000000EA1",
+    "SERVICE-00000000000010B7",
+    "SERVICE-000000000000121D",
+    "SERVICE-000000000000129C",
+    "SERVICE-0000000000001769"
+  ],
+  "z": 2.7,
+  "before": 0.024077704176306725,
+  "after": 0.055467668920755386,
+  "threshold": 0.0547911711037159,
+  "monitor_score": 2.7000012397766113,
+  "monitor_threshold": 3.0,
+  "model_sha256": "553d4ba5cc9298d0e7844d1db981a17f73aef2a36874f654fce41c034a8ef20a",
+  "selection": "validation origins and customers ordered by public-ID hash; first passing controlled sensitivity scenario; outcomes unused",
+  "type": "controlled synthetic receipt replacement in six-hour window",
+  "trials": [
+    {
+      "customer": "CO-027647",
+      "origin": 1790208000000,
+      "before": 0.024077704176306725,
+      "after": 0.055467668920755386,
+      "monitor_score": 2.7000012397766113,
+      "pass": true
+    }
+  ]
+}

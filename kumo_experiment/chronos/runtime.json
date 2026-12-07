@@ -1,0 +1,6 @@
+{
+  "device": "cuda",
+  "torch": "2.12.0a0+rocm7.12.0a20260307",
+  "load_seconds": 0.3925038219895214,
+  "model_revision": "82143e8cca0640097599f53020829e66423e1f20"
+}

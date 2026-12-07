@@ -1,0 +1,126 @@
+{
+  "training_job": {
+    "num_experiments": 1,
+    "metrics": [
+      "auroc",
+      "ap"
+    ],
+    "tune_metric": "loss",
+    "pruning": null,
+    "disable_compilation": true,
+    "refit_trainval": false,
+    "refit_full": false,
+    "disable_explain": true,
+    "manual_seed": 20261205
+  },
+  "column_processing": {
+    "encoder_overrides": null,
+    "na_strategy": null
+  },
+  "neighbor_sampling": {
+    "max_target_neighbors_per_entity": "???",
+    "num_neighbors": [
+      [
+        32,
+        8,
+        8
+      ]
+    ],
+    "sample_from_entity_table": true,
+    "adaptive_sampling": false
+  },
+  "optimization": {
+    "max_epochs": 15,
+    "min_steps_per_epoch": 1,
+    "max_steps_per_epoch": 592,
+    "max_val_steps": 1000,
+    "max_test_steps": 2000,
+    "loss": [
+      "binary_cross_entropy"
+    ],
+    "optimizer": [
+      "Adam"
+    ],
+    "base_lr": [
+      0.001
+    ],
+    "weight_decay": [
+      1e-06
+    ],
+    "batch_size": [
+      128
+    ],
+    "lookup_optimization": "???",
+    "early_stopping": [
+      {
+        "min_delta": 0.0,
+        "patience": 3
+      }
+    ],
+    "lr_scheduler": [
+      {
+        "name": "constant_with_warmup",
+        "interval": "step",
+        "kwargs": {
+          "warmup_ratio_or_steps": 0.1
+        }
+      }
+    ],
+    "majority_sampling_ratio": [
+      null
+    ],
+    "weight_mode": [
+      null
+    ],
+    "target_fraction": "???",
+    "overlap_ratio": "???"
+  },
+  "model_architecture": {
+    "model": [
+      {
+        "name": "GNN",
+        "channels": [
+          64
+        ],
+        "aggregation": [
+          [
+            "sum",
+            "mean",
+            "max"
+          ]
+        ],
+        "dropout": [
+          0.0
+        ]
+      }
+    ],
+    "channels": "???",
+    "num_pre_message_passing_layers": [
+      1
+    ],
+    "num_post_message_passing_layers": [
+      2
+    ],
+    "aggregation": "???",
+    "activation": [
+      "relu"
+    ],
+    "normalization": [
+      "layer_norm"
+    ],
+    "module": "???",
+    "handle_new_target_entities": "???",
+    "target_embedding_mode": "???",
+    "output_embedding_dim": "???",
+    "ranking_embedding_loss_coeff": "???",
+    "embedding_norm_reg_coeff": "???",
+    "distance_measure": "???",
+    "use_seq_id": [
+      false
+    ],
+    "prediction_time_encodings": "???",
+    "past_encoder": "???",
+    "handle_new_entities": "???",
+    "forecast_type": "???"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-12-06T01:07:01.101467+00:00",
+  "status": "research and proposed experiment; no new model fit or deployment",
+  "sources": {
+    "model_card": "https://huggingface.co/amazon/chronos-3-base",
+    "chronos3_announcement": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "repository": "https://github.com/amazon-science/chronos-forecasting",
+    "decathlon_chronos2": "https://aws.amazon.com/blogs/machine-learning/how-decathlon-runs-demand-forecasting-at-scale-with-chronos-2/",
+    "anomaly_detection_discussion": "https://github.com/amazon-science/chronos-forecasting/discussions/335",
+    "dynatrace_version_detection": "https://docs.dynatrace.com/docs/deliver/release-monitoring/version-detection-strategies-latest",
+    "sre_change_evaluation": "https://sre.google/workbook/canarying-releases/",
+    "sre_error_budget": "https://sre.google/workbook/alerting-on-slos/"
+  },
+  "local_metrics_source": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_pilot_v2/chronos/forecast_metrics.csv",
+  "test_metrics": [
+    {
+      "metric": "cpu_percent",
+      "chronos_mae": 2.688607931137085,
+      "best_simple_baseline": "seasonal_24h",
+      "baseline_mae": 3.772088289260864,
+      "reduction_pct": 28.723621374622855,
+      "coverage80": 0.8230054026277047
+    },
+    {
+      "metric": "error_rate",
+      "chronos_mae": 0.001211917027831,
+      "best_simple_baseline": "last_value",
+      "baseline_mae": 0.0017418891657143,
+      "reduction_pct": 30.425135440002194,
+      "coverage80": 0.8245159632506083
+    },
+    {
+      "metric": "latency_p95_ms",
+      "chronos_mae": 14.61037540435791,
+      "best_simple_baseline": "seasonal_24h",
+      "baseline_mae": 21.070606231689453,
+      "reduction_pct": 30.659919113364577,
+      "coverage80": 0.8284788516240361
+    },
+    {
+      "metric": "memory_percent",
+      "chronos_mae": 1.6447386741638184,
+      "best_simple_baseline": "last_value",
+      "baseline_mae": 2.3006362915039062,
+      "reduction_pct": 28.509400628090297,
+      "coverage80": 0.8166809205050792
+    },
+    {
+      "metric": "request_count",
+      "chronos_mae": 134.06614685058594,
+      "best_simple_baseline": "seasonal_24h",
+      "baseline_mae": 184.9007568359375,
+      "reduction_pct": 27.492916121731792,
+      "coverage80": 0.8026909814818548
+    }
+  ],
+  "runtime": {
+    "origins": 77,
+    "service_origins": 339532,
+    "variates": 5,
+    "total_seconds": 2659.4441547488677,
+    "median_origin_seconds": 32.949051767005585,
+    "p95_origin_seconds": 33.64624910920393,
+    "peak_process_rss_bytes": 4122910720,
+    "cache_bytes": 2145682614,
+    "model_bytes": 946792586,
+    "raw_invalid_fraction": {
+      "steps": 1.5984668068376262e-05,
+      "max": 9.060319870579386e-05,
+      "sum": 3.911357313306272e-06
+    },
+    "gpu_peak_allocated_bytes": 1374056448,
+    "gpu_peak_reserved_bytes": 1533018112
+  },
+  "user_operating_model": "SRE-owned background observation after development-team deployments; consume existing observability/change metadata, independent of deployment pipelines",
+  "current_inputs": {
+    "telemetry": [
+      "request_count",
+      "error_rate",
+      "latency_p95_ms",
+      "cpu_percent",
+      "memory_percent"
+    ],
+    "change_metadata": [
+      "service_id",
+      "planned_start_ms",
+      "announced_ms",
+      "executed_ms",
+      "available_at_ms",
+      "change_type",
+      "risk_class",
+      "rollout_fraction",
+      "team"
+    ],
+    "routing": "applications.owning_team and historical customer/app/service/host topology"
+  },
+  "not_yet_evaluated": [
+    "post-change regression detection from pre-change forecasts",
+    "storage-specific series",
+    "forecast-driven capacity actions",
+    "SLO-budget forecasting",
+    "text-steered change forecasts",
+    "grouped cross-service forecasting"
+  ]
+}

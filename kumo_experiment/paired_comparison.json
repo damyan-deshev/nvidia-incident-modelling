@@ -1,0 +1,189 @@
+{
+  "paired_rows": 1152,
+  "prevalence": 0.014756944444444444,
+  "independent_incident_families": 16,
+  "bootstrap": {
+    "method": "paired two-day calendar blocks merged across shared incident families",
+    "clusters": [
+      [
+        1791763200000,
+        1791849600000
+      ],
+      [
+        1791936000000,
+        1792022400000
+      ],
+      [
+        1792108800000,
+        1792195200000
+      ],
+      [
+        1792281600000,
+        1792368000000
+      ],
+      [
+        1792454400000,
+        1792540800000
+      ],
+      [
+        1792627200000,
+        1792713600000
+      ],
+      [
+        1792800000000,
+        1792886400000
+      ],
+      [
+        1792972800000,
+        1793059200000
+      ],
+      [
+        1793145600000,
+        1793232000000
+      ]
+    ],
+    "samples": 1000,
+    "delta_AP_95pct": [
+      -0.00869153333610264,
+      0.006757409219722196,
+      0.044011918169607485
+    ],
+    "delta_Brier_95pct": [
+      -7.015187293291092e-07,
+      5.4016709327697754e-08,
+      8.5711944848299e-07
+    ]
+  },
+  "arms": {
+    "K_base": {
+      "rows": 1152,
+      "positives": 17,
+      "prevalence": 0.014756944444444444,
+      "average_precision": 0.019541100375820405,
+      "roc_auc": 0.5899974086550921,
+      "brier": 0.014580119446930459,
+      "log_loss": 0.07887414324014241,
+      "alerts": 1,
+      "true_alerts": 0,
+      "false_alerts": 1,
+      "alert_rate": 0.0008680555555555555,
+      "precision": 0.0,
+      "recall": 0.0,
+      "daily_top_1pct": {
+        "alerts": 18,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "family": {
+        "count": 16,
+        "alerted": 0,
+        "recall": 0.0,
+        "median_best_daily_lead_hours": null,
+        "daily_budget_recall": 0.0
+      },
+      "calibration_bins": [
+        {
+          "n": 1152,
+          "mean_score": 0.008327296935021877,
+          "observed": 0.014756944444444444
+        }
+      ]
+    },
+    "K_plus_chronos": {
+      "rows": 1152,
+      "positives": 17,
+      "prevalence": 0.014756944444444444,
+      "average_precision": 0.025059533980776875,
+      "roc_auc": 0.5946100025913448,
+      "brier": 0.014580204077114125,
+      "log_loss": 0.07887934558974169,
+      "alerts": 14,
+      "true_alerts": 1,
+      "false_alerts": 13,
+      "alert_rate": 0.012152777777777778,
+      "precision": 0.07142857142857142,
+      "recall": 0.058823529411764705,
+      "daily_top_1pct": {
+        "alerts": 18,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "family": {
+        "count": 16,
+        "alerted": 1,
+        "recall": 0.0625,
+        "median_best_daily_lead_hours": 4.720263888888889,
+        "daily_budget_recall": 0.0
+      },
+      "calibration_bins": [
+        {
+          "n": 1152,
+          "mean_score": 0.00832508597522974,
+          "observed": 0.014756944444444444
+        }
+      ]
+    }
+  },
+  "delta_AP": 0.00551843360495647,
+  "delta_Brier": 8.463018366655639e-08,
+  "training_costs": {
+    "K_base": {
+      "seconds": 20.099340916145593,
+      "metrics": {
+        "val_loss": 0.044081911444664,
+        "val_ap": 0.12861010432243347,
+        "val_auroc": 0.6361256837844849,
+        "test_loss": 0.0824194848537445,
+        "test_ap": 0.03846153989434242,
+        "test_auroc": 0.60317462682724,
+        "train_loss": 0.05333425849676132,
+        "train_ap": 0.005941504146903753,
+        "train_auroc": 0.39114609360694885
+      },
+      "original_bundle": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_experiment/K_base/scratch/trainers/f82dfa50c6e54ef185a6720c22e4fdf1/runs/f82dfa50c6e54ef185a6720c22e4fdf1-fit-8010ab176df24089be506174e4fb8726/published-model",
+      "accelerator": "mps",
+      "engine": "1.1.0"
+    },
+    "K_plus_chronos": {
+      "seconds": 20.68870066618547,
+      "metrics": {
+        "val_loss": 0.04543964937329292,
+        "val_ap": 0.017781713977456093,
+        "val_auroc": 0.7159686088562012,
+        "test_loss": 0.08307556807994843,
+        "test_ap": 0.03846153989434242,
+        "test_auroc": 0.60317462682724,
+        "train_loss": 0.05197661370038986,
+        "train_ap": 0.005805115215480328,
+        "train_auroc": 0.42313361167907715
+      },
+      "original_bundle": "/Users/damyandeshev/Downloads/nvidia-incident-modelling/kumo_experiment/K_plus_chronos/scratch/trainers/856fd9f436d04edf837e1193c2088ae7/runs/856fd9f436d04edf837e1193c2088ae7-fit-6bdbc10b318c4d8e8e5dad188d8df347/published-model",
+      "accelerator": "mps",
+      "engine": "1.1.0"
+    }
+  },
+  "forecast_costs": {
+    "origins": 77,
+    "service_origins": 30256,
+    "variates": 5,
+    "total_seconds": 593.9249645916861,
+    "median_origin_seconds": 7.726837948022876,
+    "p95_origin_seconds": 7.838975624006707,
+    "peak_process_rss_bytes": 2467119104,
+    "cache_bytes": 208408177,
+    "model_bytes": 946792586,
+    "raw_invalid_fraction": {
+      "steps": 2.942202064170107e-05,
+      "max": 0.0001099380938160899,
+      "sum": 6.56463257153706e-06
+    }
+  },
+  "forecast_coverage": {
+    "all_required_service_origins": true,
+    "finite_feature_rows": true,
+    "origin_and_availability_checks": true
+  },
+  "all_calendar_test": true,
+  "seed_count": 1,
+  "identical_model_plans": true
+}

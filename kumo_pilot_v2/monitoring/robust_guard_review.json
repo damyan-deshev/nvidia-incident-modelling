@@ -1,0 +1,514 @@
+[
+  {
+    "service": "SERVICE-00000000000002E9",
+    "metric": "error_rate",
+    "median": 0.002013495657593012,
+    "robust_sigma": 0.0008792727220337837,
+    "peak": 0.019467733974866314,
+    "robust_z": 19.850767435274385
+  },
+  {
+    "service": "SERVICE-00000000000002E9",
+    "metric": "latency_p95_ms",
+    "median": 117.12384033203125,
+    "robust_sigma": 12.356542112731933,
+    "peak": 249.20373404984878,
+    "robust_z": 10.689065963019303
+  },
+  {
+    "service": "SERVICE-00000000000002E9",
+    "metric": "cpu_percent",
+    "median": 31.960371017456055,
+    "robust_sigma": 5.081277476119995,
+    "peak": 40.06620055563843,
+    "robust_z": 1.5952345795474832
+  },
+  {
+    "service": "SERVICE-00000000000002E9",
+    "metric": "memory_percent",
+    "median": 29.062376022338867,
+    "robust_sigma": 1.9440772350311277,
+    "peak": 32.334779202879766,
+    "robust_z": 1.6832680932496502
+  },
+  {
+    "service": "SERVICE-00000000000004FF",
+    "metric": "error_rate",
+    "median": 0.0005878818046767265,
+    "robust_sigma": 0.0002959455885080388,
+    "peak": 0.0012257522264255772,
+    "robust_z": 2.1553638456466606
+  },
+  {
+    "service": "SERVICE-00000000000004FF",
+    "metric": "latency_p95_ms",
+    "median": 146.8318634033203,
+    "robust_sigma": 15.559517797851562,
+    "peak": 168.63997987519784,
+    "robust_z": 1.401593336966314
+  },
+  {
+    "service": "SERVICE-00000000000004FF",
+    "metric": "cpu_percent",
+    "median": 28.536592483520508,
+    "robust_sigma": 5.191909454154968,
+    "peak": 34.44168060328392,
+    "robust_z": 1.1373634636554966
+  },
+  {
+    "service": "SERVICE-00000000000004FF",
+    "metric": "memory_percent",
+    "median": 38.39571762084961,
+    "robust_sigma": 2.005715556335449,
+    "peak": 40.852381241089795,
+    "robust_z": 1.2248315133620655
+  },
+  {
+    "service": "SERVICE-0000000000000665",
+    "metric": "error_rate",
+    "median": 0.004110966343432665,
+    "robust_sigma": 0.0018621697899419813,
+    "peak": 0.007476510520523989,
+    "robust_z": 1.8073240127025059
+  },
+  {
+    "service": "SERVICE-0000000000000665",
+    "metric": "latency_p95_ms",
+    "median": 86.17778015136719,
+    "robust_sigma": 8.674825259399414,
+    "peak": 99.86205837552868,
+    "robust_z": 1.5774701870028094
+  },
+  {
+    "service": "SERVICE-0000000000000665",
+    "metric": "cpu_percent",
+    "median": 27.970340728759766,
+    "robust_sigma": 4.967901084136963,
+    "peak": 34.003092908093414,
+    "robust_z": 1.2143462756528847
+  },
+  {
+    "service": "SERVICE-0000000000000665",
+    "metric": "memory_percent",
+    "median": 62.06248092651367,
+    "robust_sigma": 1.8538777793884276,
+    "peak": 64.64638234971143,
+    "robust_z": 1.3937819698395422
+  },
+  {
+    "service": "SERVICE-00000000000006E4",
+    "metric": "error_rate",
+    "median": 0.0021788652520626783,
+    "robust_sigma": 0.001161007960292045,
+    "peak": 0.004261887910185054,
+    "robust_z": 1.7941501948000451
+  },
+  {
+    "service": "SERVICE-00000000000006E4",
+    "metric": "latency_p95_ms",
+    "median": 186.36966705322266,
+    "robust_sigma": 20.251880287170408,
+    "peak": 214.35153497849387,
+    "robust_z": 1.3816923430560553
+  },
+  {
+    "service": "SERVICE-00000000000006E4",
+    "metric": "cpu_percent",
+    "median": 22.99196720123291,
+    "robust_sigma": 4.993498647308349,
+    "peak": 28.872735573807024,
+    "robust_z": 1.1776849836024348
+  },
+  {
+    "service": "SERVICE-00000000000006E4",
+    "metric": "memory_percent",
+    "median": 61.53938674926758,
+    "robust_sigma": 2.078820748901367,
+    "peak": 64.20915023754522,
+    "robust_z": 1.2842682514538966
+  },
+  {
+    "service": "SERVICE-0000000000000BB1",
+    "metric": "error_rate",
+    "median": 0.0009925581398420036,
+    "robust_sigma": 0.0004928186549164821,
+    "peak": 0.001984250826552288,
+    "robust_z": 2.0122872314530107
+  },
+  {
+    "service": "SERVICE-0000000000000BB1",
+    "metric": "latency_p95_ms",
+    "median": 114.94255065917969,
+    "robust_sigma": 13.288291149902342,
+    "peak": 134.31363924895902,
+    "robust_z": 1.4577561833390213
+  },
+  {
+    "service": "SERVICE-0000000000000BB1",
+    "metric": "cpu_percent",
+    "median": 35.73122215270996,
+    "robust_sigma": 4.327164555358887,
+    "peak": 41.62698263718488,
+    "robust_z": 1.3624997175514018
+  },
+  {
+    "service": "SERVICE-0000000000000BB1",
+    "metric": "memory_percent",
+    "median": 61.75005340576172,
+    "robust_sigma": 1.6407551605224608,
+    "peak": 64.14508570272204,
+    "robust_z": 1.4597134018445996
+  },
+  {
+    "service": "SERVICE-0000000000000BE9",
+    "metric": "error_rate",
+    "median": 0.001272057939786464,
+    "robust_sigma": 0.0006228103968431241,
+    "peak": 0.002194857468006766,
+    "robust_z": 1.4816700763149595
+  },
+  {
+    "service": "SERVICE-0000000000000BE9",
+    "metric": "latency_p95_ms",
+    "median": 91.5794448852539,
+    "robust_sigma": 10.090722285461425,
+    "peak": 105.79821162265075,
+    "robust_z": 1.4090930594614672
+  },
+  {
+    "service": "SERVICE-0000000000000BE9",
+    "metric": "cpu_percent",
+    "median": 37.83823585510254,
+    "robust_sigma": 4.438451177215576,
+    "peak": 43.62426371168987,
+    "robust_z": 1.3036141720538528
+  },
+  {
+    "service": "SERVICE-0000000000000BE9",
+    "metric": "memory_percent",
+    "median": 40.37904930114746,
+    "robust_sigma": 2.1905032676696776,
+    "peak": 43.33947962410644,
+    "robust_z": 1.3514840934742687
+  },
+  {
+    "service": "SERVICE-0000000000000BF9",
+    "metric": "error_rate",
+    "median": 0.0016508328262716532,
+    "robust_sigma": 0.0007710862828418612,
+    "peak": 0.0029015881859986437,
+    "robust_z": 1.6220692645669883
+  },
+  {
+    "service": "SERVICE-0000000000000BF9",
+    "metric": "latency_p95_ms",
+    "median": 142.7220916748047,
+    "robust_sigma": 16.577990881347656,
+    "peak": 167.1920808516183,
+    "robust_z": 1.4760527588626833
+  },
+  {
+    "service": "SERVICE-0000000000000BF9",
+    "metric": "cpu_percent",
+    "median": 34.04312515258789,
+    "robust_sigma": 4.592357515525817,
+    "peak": 39.815540612361985,
+    "robust_z": 1.2569612536172856
+  },
+  {
+    "service": "SERVICE-0000000000000BF9",
+    "metric": "memory_percent",
+    "median": 36.831504821777344,
+    "robust_sigma": 2.134130375289917,
+    "peak": 39.62058813173184,
+    "robust_z": 1.3068945282106341
+  },
+  {
+    "service": "SERVICE-0000000000000BFE",
+    "metric": "error_rate",
+    "median": 0.0016966327093541622,
+    "robust_sigma": 0.0007947479995898902,
+    "peak": 0.0031800097425214073,
+    "robust_z": 1.866474698813592
+  },
+  {
+    "service": "SERVICE-0000000000000BFE",
+    "metric": "latency_p95_ms",
+    "median": 181.88768005371094,
+    "robust_sigma": 20.69246830444336,
+    "peak": 208.94443740864,
+    "robust_z": 1.307565485028148
+  },
+  {
+    "service": "SERVICE-0000000000000BFE",
+    "metric": "cpu_percent",
+    "median": 41.4327278137207,
+    "robust_sigma": 4.679710755157471,
+    "peak": 47.34825691047757,
+    "robust_z": 1.264080069529386
+  },
+  {
+    "service": "SERVICE-0000000000000BFE",
+    "metric": "memory_percent",
+    "median": 62.888099670410156,
+    "robust_sigma": 1.8074277603149413,
+    "peak": 65.36854382194524,
+    "robust_z": 1.3723614331910385
+  },
+  {
+    "service": "SERVICE-0000000000000C02",
+    "metric": "error_rate",
+    "median": 0.0025419298326596618,
+    "robust_sigma": 0.0012917388072470203,
+    "peak": 0.004569149272792638,
+    "robust_z": 1.5693725610469405
+  },
+  {
+    "service": "SERVICE-0000000000000C02",
+    "metric": "latency_p95_ms",
+    "median": 362.86045837402344,
+    "robust_sigma": 40.16731606750488,
+    "peak": 411.12273909727804,
+    "robust_z": 1.2015311314837513
+  },
+  {
+    "service": "SERVICE-0000000000000C02",
+    "metric": "cpu_percent",
+    "median": 40.27441215515137,
+    "robust_sigma": 4.919853338241577,
+    "peak": 46.41640385776396,
+    "robust_z": 1.248409511493248
+  },
+  {
+    "service": "SERVICE-0000000000000C02",
+    "metric": "memory_percent",
+    "median": 54.52834701538086,
+    "robust_sigma": 2.0926714851379393,
+    "peak": 57.44340823907772,
+    "robust_z": 1.3929855901413557
+  },
+  {
+    "service": "SERVICE-0000000000000C0A",
+    "metric": "error_rate",
+    "median": 0.005327923689037561,
+    "robust_sigma": 0.002564516414143145,
+    "peak": 0.03486488651887064,
+    "robust_z": 11.517556552548701
+  },
+  {
+    "service": "SERVICE-0000000000000C0A",
+    "metric": "latency_p95_ms",
+    "median": 132.05538940429688,
+    "robust_sigma": 14.9455891456604,
+    "peak": 341.8953682085329,
+    "robust_z": 14.04026142824655
+  },
+  {
+    "service": "SERVICE-0000000000000C0A",
+    "metric": "cpu_percent",
+    "median": 18.59684181213379,
+    "robust_sigma": 4.97793989868164,
+    "peak": 28.126243313934875,
+    "robust_z": 1.9143263469944378
+  },
+  {
+    "service": "SERVICE-0000000000000C0A",
+    "metric": "memory_percent",
+    "median": 43.56692695617676,
+    "robust_sigma": 1.949563235092163,
+    "peak": 48.20512544914426,
+    "robust_z": 2.3790962044625545
+  },
+  {
+    "service": "SERVICE-0000000000000C30",
+    "metric": "error_rate",
+    "median": 0.0010353123070672154,
+    "robust_sigma": 0.0005542070038150995,
+    "peak": 0.002080059015178744,
+    "robust_z": 1.8851200019480234
+  },
+  {
+    "service": "SERVICE-0000000000000C30",
+    "metric": "latency_p95_ms",
+    "median": 325.24072265625,
+    "robust_sigma": 36.16463993225098,
+    "peak": 376.43294412284973,
+    "robust_z": 1.4155324527632702
+  },
+  {
+    "service": "SERVICE-0000000000000C30",
+    "metric": "cpu_percent",
+    "median": 45.562843322753906,
+    "robust_sigma": 4.637632569122315,
+    "peak": 51.83454854708209,
+    "robust_z": 1.3523506079558014
+  },
+  {
+    "service": "SERVICE-0000000000000C30",
+    "metric": "memory_percent",
+    "median": 53.010108947753906,
+    "robust_sigma": 2.1231046463012695,
+    "peak": 55.49163732960894,
+    "robust_z": 1.1688205695268896
+  },
+  {
+    "service": "SERVICE-0000000000000EA1",
+    "metric": "error_rate",
+    "median": 0.0014158092089928687,
+    "robust_sigma": 0.0007983303871646057,
+    "peak": 0.02293229611544626,
+    "robust_z": 26.951857592283986
+  },
+  {
+    "service": "SERVICE-0000000000000EA1",
+    "metric": "latency_p95_ms",
+    "median": 158.2162857055664,
+    "robust_sigma": 17.352749826049802,
+    "peak": 321.4097432514566,
+    "robust_z": 9.404472442800133
+  },
+  {
+    "service": "SERVICE-0000000000000EA1",
+    "metric": "cpu_percent",
+    "median": 13.858917236328125,
+    "robust_sigma": 4.183753726959228,
+    "peak": 22.430283571294073,
+    "robust_z": 2.0487263099961806
+  },
+  {
+    "service": "SERVICE-0000000000000EA1",
+    "metric": "memory_percent",
+    "median": 37.6738166809082,
+    "robust_sigma": 2.20009528427124,
+    "peak": 41.78016087738128,
+    "robust_z": 1.8664392518950652
+  },
+  {
+    "service": "SERVICE-00000000000010B7",
+    "metric": "error_rate",
+    "median": 0.0019315461395308375,
+    "robust_sigma": 0.0009099209208623506,
+    "peak": 0.003278173858050318,
+    "robust_z": 1.479939286639606
+  },
+  {
+    "service": "SERVICE-00000000000010B7",
+    "metric": "latency_p95_ms",
+    "median": 145.80377960205078,
+    "robust_sigma": 16.845911288452147,
+    "peak": 168.95213316280524,
+    "robust_z": 1.3741229645808848
+  },
+  {
+    "service": "SERVICE-00000000000010B7",
+    "metric": "cpu_percent",
+    "median": 21.745497703552246,
+    "robust_sigma": 4.269373503684998,
+    "peak": 27.578717510738695,
+    "robust_z": 1.366294094941953
+  },
+  {
+    "service": "SERVICE-00000000000010B7",
+    "metric": "memory_percent",
+    "median": 32.7794075012207,
+    "robust_sigma": 1.9281211755752563,
+    "peak": 35.58831201367514,
+    "robust_z": 1.456809119694669
+  },
+  {
+    "service": "SERVICE-000000000000121D",
+    "metric": "error_rate",
+    "median": 0.0015703242970630527,
+    "robust_sigma": 0.0007735945539199746,
+    "peak": 0.003008042079764419,
+    "robust_z": 1.858490051947926
+  },
+  {
+    "service": "SERVICE-000000000000121D",
+    "metric": "latency_p95_ms",
+    "median": 241.19020080566406,
+    "robust_sigma": 27.173888937377928,
+    "peak": 278.6576876254712,
+    "robust_z": 1.3788047381127808
+  },
+  {
+    "service": "SERVICE-000000000000121D",
+    "metric": "cpu_percent",
+    "median": 30.48816967010498,
+    "robust_sigma": 4.586727295875549,
+    "peak": 36.954260053322436,
+    "robust_z": 1.4097394429862566
+  },
+  {
+    "service": "SERVICE-000000000000121D",
+    "metric": "memory_percent",
+    "median": 49.31364822387695,
+    "robust_sigma": 1.7218998882293701,
+    "peak": 51.613160942059764,
+    "robust_z": 1.3354508783593686
+  },
+  {
+    "service": "SERVICE-000000000000129C",
+    "metric": "error_rate",
+    "median": 0.0017095704097300768,
+    "robust_sigma": 0.000902068172651343,
+    "peak": 0.003213484666964142,
+    "robust_z": 1.6671847015883363
+  },
+  {
+    "service": "SERVICE-000000000000129C",
+    "metric": "latency_p95_ms",
+    "median": 184.7580795288086,
+    "robust_sigma": 21.564210681152343,
+    "peak": 213.40139545387925,
+    "robust_z": 1.328280285728502
+  },
+  {
+    "service": "SERVICE-000000000000129C",
+    "metric": "cpu_percent",
+    "median": 31.024540901184082,
+    "robust_sigma": 4.684154697990417,
+    "peak": 36.62721904174677,
+    "robust_z": 1.196091611356545
+  },
+  {
+    "service": "SERVICE-000000000000129C",
+    "metric": "memory_percent",
+    "median": 45.601444244384766,
+    "robust_sigma": 1.855025880432129,
+    "peak": 48.25883333027951,
+    "robust_z": 1.4325347769680186
+  },
+  {
+    "service": "SERVICE-0000000000001769",
+    "metric": "error_rate",
+    "median": 0.0014334296574816108,
+    "robust_sigma": 0.0007220273829298094,
+    "peak": 0.0033870452888276905,
+    "robust_z": 2.7057362054868173
+  },
+  {
+    "service": "SERVICE-0000000000001769",
+    "metric": "latency_p95_ms",
+    "median": 180.75406646728516,
+    "robust_sigma": 21.115772593688963,
+    "peak": 210.8038018596959,
+    "robust_z": 1.4230942893082659
+  },
+  {
+    "service": "SERVICE-0000000000001769",
+    "metric": "cpu_percent",
+    "median": 34.94363784790039,
+    "robust_sigma": 4.056331478118897,
+    "peak": 41.150996537350565,
+    "robust_z": 1.5302888146431282
+  },
+  {
+    "service": "SERVICE-0000000000001769",
+    "metric": "memory_percent",
+    "median": 47.04530715942383,
+    "robust_sigma": 1.9749826446533203,
+    "peak": 49.57873446419383,
+    "robust_z": 1.2827592746845162
+  }
+]

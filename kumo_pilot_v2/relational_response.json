@@ -1,0 +1,21 @@
+{
+  "customer_id": "CO-025214",
+  "arm": "K_base",
+  "stage": 4,
+  "same_clock": true,
+  "comparison": "rising versus benign telemetry, same change and topology",
+  "groups": {
+    "False": {
+      "customers": 1852,
+      "mean_delta": -1.6091966301146066e-11,
+      "max_absolute_delta": 1.7695128917694092e-08,
+      "changed_above_1e_6": 0
+    },
+    "True": {
+      "customers": 196,
+      "mean_delta": 0.011310757137835026,
+      "max_absolute_delta": 0.04926816374063492,
+      "changed_above_1e_6": 196
+    }
+  }
+}

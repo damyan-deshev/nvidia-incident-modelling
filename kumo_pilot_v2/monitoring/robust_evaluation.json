@@ -1,0 +1,18 @@
+{
+  "test": {
+    "rows": 36864,
+    "positives": 443,
+    "alerts": 27489,
+    "true_alerts": 380,
+    "precision": 0.0138237113027029,
+    "average_precision": 0.024616502956232487
+  },
+  "validation": {
+    "rows": 30720,
+    "positives": 341,
+    "alerts": 22977,
+    "true_alerts": 290,
+    "precision": 0.012621316969143056,
+    "average_precision": 0.024625887705458867
+  }
+}
